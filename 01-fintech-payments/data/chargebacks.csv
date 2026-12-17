@@ -1,0 +1,995 @@
+chargeback_id,transaction_id,opened_date,reason,outcome
+CB00001,T0000058,2025-04-01,Incorrect amount,Lost by merchant
+CB00002,T0000091,2025-03-09,Incorrect amount,Lost by merchant
+CB00003,T0000106,2025-12-28,Incorrect amount,Lost by merchant
+CB00004,T0000125,2025-10-11,Duplicate charge,Won by merchant
+CB00005,T0000190,2025-02-02,Duplicate charge,Won by merchant
+CB00006,T0000194,2025-06-23,Duplicate charge,Lost by merchant
+CB00007,T0000207,2025-02-03,Duplicate charge,Lost by merchant
+CB00008,T0000254,2025-07-25,Unrecognised transaction,Lost by merchant
+CB00009,T0000347,2025-05-16,Incorrect amount,Won by merchant
+CB00010,T0000358,2025-08-06,Service not received,Won by merchant
+CB00011,T0000366,2025-10-16,Unrecognised transaction,Won by merchant
+CB00012,T0000432,2025-10-10,Incorrect amount,Pending
+CB00013,T0000478,2025-04-30,Incorrect amount,Lost by merchant
+CB00014,T0000571,2025-06-04,Service not received,Won by merchant
+CB00015,T0000676,2025-08-29,Unrecognised transaction,Won by merchant
+CB00016,T0000686,2025-08-24,Service not received,Lost by merchant
+CB00017,T0000691,2025-08-23,Service not received,Lost by merchant
+CB00018,T0000709,2025-10-28,Unrecognised transaction,Won by merchant
+CB00019,T0000713,2025-06-07,Service not received,Lost by merchant
+CB00020,T0000782,2025-08-22,Incorrect amount,Lost by merchant
+CB00021,T0000825,2025-06-28,Incorrect amount,Lost by merchant
+CB00022,T0000866,2025-04-13,Unrecognised transaction,Lost by merchant
+CB00023,T0000878,2025-10-15,Duplicate charge,Won by merchant
+CB00024,T0000891,2025-05-07,Unrecognised transaction,Lost by merchant
+CB00025,T0000910,2025-12-13,Duplicate charge,Won by merchant
+CB00026,T0000912,2025-04-07,Unrecognised transaction,Lost by merchant
+CB00027,T0000938,2025-11-28,Unrecognised transaction,Lost by merchant
+CB00028,T0001030,2025-12-10,Duplicate charge,Lost by merchant
+CB00029,T0001038,2025-05-26,Service not received,Won by merchant
+CB00030,T0001064,2025-03-04,Unrecognised transaction,Pending
+CB00031,T0001067,2025-09-26,Duplicate charge,Lost by merchant
+CB00032,T0001075,2025-04-14,Unrecognised transaction,Won by merchant
+CB00033,T0001085,2025-05-23,Unrecognised transaction,Won by merchant
+CB00034,T0001153,2025-02-12,Unrecognised transaction,Lost by merchant
+CB00035,T0001167,2025-11-02,Duplicate charge,Lost by merchant
+CB00036,T0001231,2025-01-23,Unrecognised transaction,Won by merchant
+CB00037,T0001304,2025-09-20,Duplicate charge,Won by merchant
+CB00038,T0001361,2025-10-05,Incorrect amount,Lost by merchant
+CB00039,T0001381,2025-10-25,Service not received,Lost by merchant
+CB00040,T0001489,2025-04-09,Duplicate charge,Lost by merchant
+CB00041,T0001532,2025-02-12,Incorrect amount,Lost by merchant
+CB00042,T0001670,2025-04-10,Duplicate charge,Won by merchant
+CB00043,T0001675,2025-03-06,Service not received,Lost by merchant
+CB00044,T0001690,2025-10-16,Incorrect amount,Won by merchant
+CB00045,T0001715,2025-09-23,Service not received,Lost by merchant
+CB00046,T0001722,2025-05-25,Unrecognised transaction,Won by merchant
+CB00047,T0001755,2025-07-23,Unrecognised transaction,Won by merchant
+CB00048,T0001784,2026-01-04,Service not received,Pending
+CB00049,T0001802,2025-05-06,Duplicate charge,Lost by merchant
+CB00050,T0001816,2025-12-03,Unrecognised transaction,Lost by merchant
+CB00051,T0001840,2025-09-07,Duplicate charge,Lost by merchant
+CB00052,T0001847,2025-03-07,Incorrect amount,Won by merchant
+CB00053,T0001911,2025-04-24,Unrecognised transaction,Won by merchant
+CB00054,T0001920,2025-06-25,Incorrect amount,Won by merchant
+CB00055,T0001922,2026-02-01,Duplicate charge,Won by merchant
+CB00056,T0001953,2025-05-27,Unrecognised transaction,Won by merchant
+CB00057,T0001987,2025-04-24,Duplicate charge,Lost by merchant
+CB00058,T0002055,2025-07-05,Duplicate charge,Won by merchant
+CB00059,T0002058,2025-06-21,Service not received,Lost by merchant
+CB00060,T0002081,2025-07-11,Unrecognised transaction,Won by merchant
+CB00061,T0002111,2025-12-27,Incorrect amount,Won by merchant
+CB00062,T0002135,2025-07-30,Service not received,Won by merchant
+CB00063,T0002179,2025-10-25,Duplicate charge,Lost by merchant
+CB00064,T0002188,2025-12-26,Duplicate charge,Pending
+CB00065,T0002212,2026-01-23,Service not received,Lost by merchant
+CB00066,T0002243,2025-12-08,Service not received,Won by merchant
+CB00067,T0002295,2025-11-09,Service not received,Lost by merchant
+CB00068,T0002464,2025-11-20,Duplicate charge,Won by merchant
+CB00069,T0002500,2025-07-21,Duplicate charge,Pending
+CB00070,T0002646,2025-07-02,Duplicate charge,Won by merchant
+CB00071,T0002649,2025-12-18,Duplicate charge,Lost by merchant
+CB00072,T0002742,2025-07-05,Duplicate charge,Won by merchant
+CB00073,T0002756,2025-09-18,Duplicate charge,Won by merchant
+CB00074,T0002912,2025-09-16,Service not received,Lost by merchant
+CB00075,T0002921,2025-02-18,Duplicate charge,Lost by merchant
+CB00076,T0002954,2025-06-21,Incorrect amount,Won by merchant
+CB00077,T0002979,2025-08-19,Unrecognised transaction,Won by merchant
+CB00078,T0002984,2025-09-02,Incorrect amount,Lost by merchant
+CB00079,T0003004,2026-02-14,Unrecognised transaction,Pending
+CB00080,T0003011,2025-06-19,Duplicate charge,Pending
+CB00081,T0003023,2025-05-07,Duplicate charge,Won by merchant
+CB00082,T0003122,2025-10-15,Duplicate charge,Pending
+CB00083,T0003168,2025-12-19,Incorrect amount,Won by merchant
+CB00084,T0003235,2025-03-13,Unrecognised transaction,Won by merchant
+CB00085,T0003385,2025-07-04,Unrecognised transaction,Won by merchant
+CB00086,T0003412,2025-10-10,Unrecognised transaction,Lost by merchant
+CB00087,T0003465,2025-09-04,Service not received,Won by merchant
+CB00088,T0003473,2025-05-12,Service not received,Lost by merchant
+CB00089,T0003539,2025-07-25,Duplicate charge,Lost by merchant
+CB00090,T0003568,2025-10-28,Service not received,Pending
+CB00091,T0003607,2025-10-29,Unrecognised transaction,Lost by merchant
+CB00092,T0003656,2025-07-28,Service not received,Won by merchant
+CB00093,T0003667,2025-06-07,Incorrect amount,Lost by merchant
+CB00094,T0003672,2025-05-07,Service not received,Won by merchant
+CB00095,T0003791,2026-01-06,Duplicate charge,Lost by merchant
+CB00096,T0003841,2025-05-17,Service not received,Won by merchant
+CB00097,T0003936,2026-01-06,Unrecognised transaction,Pending
+CB00098,T0004088,2025-06-08,Duplicate charge,Lost by merchant
+CB00099,T0004177,2025-04-19,Duplicate charge,Lost by merchant
+CB00100,T0004261,2025-12-08,Unrecognised transaction,Lost by merchant
+CB00101,T0004267,2025-04-25,Service not received,Lost by merchant
+CB00102,T0004291,2025-06-03,Duplicate charge,Lost by merchant
+CB00103,T0004293,2025-10-25,Incorrect amount,Won by merchant
+CB00104,T0004299,2025-04-19,Incorrect amount,Won by merchant
+CB00105,T0004373,2025-09-27,Service not received,Pending
+CB00106,T0004380,2025-09-09,Duplicate charge,Lost by merchant
+CB00107,T0004426,2025-07-15,Service not received,Lost by merchant
+CB00108,T0004430,2025-10-29,Duplicate charge,Lost by merchant
+CB00109,T0004431,2026-01-08,Unrecognised transaction,Won by merchant
+CB00110,T0004443,2025-10-11,Service not received,Won by merchant
+CB00111,T0004484,2025-10-29,Service not received,Won by merchant
+CB00112,T0004638,2025-12-29,Incorrect amount,Won by merchant
+CB00113,T0004711,2025-08-30,Duplicate charge,Lost by merchant
+CB00114,T0004741,2025-07-31,Unrecognised transaction,Lost by merchant
+CB00115,T0004749,2025-03-11,Duplicate charge,Lost by merchant
+CB00116,T0004804,2025-03-24,Duplicate charge,Lost by merchant
+CB00117,T0004856,2025-06-11,Duplicate charge,Pending
+CB00118,T0004921,2025-09-22,Unrecognised transaction,Pending
+CB00119,T0004949,2025-01-31,Unrecognised transaction,Pending
+CB00120,T0004950,2025-06-16,Incorrect amount,Won by merchant
+CB00121,T0004997,2025-06-17,Incorrect amount,Lost by merchant
+CB00122,T0005096,2025-11-17,Service not received,Pending
+CB00123,T0005110,2025-11-01,Service not received,Lost by merchant
+CB00124,T0005130,2026-02-01,Unrecognised transaction,Won by merchant
+CB00125,T0005144,2025-05-08,Unrecognised transaction,Won by merchant
+CB00126,T0005147,2025-04-20,Unrecognised transaction,Lost by merchant
+CB00127,T0005168,2025-05-07,Unrecognised transaction,Won by merchant
+CB00128,T0005210,2025-11-18,Incorrect amount,Won by merchant
+CB00129,T0005214,2025-11-16,Unrecognised transaction,Won by merchant
+CB00130,T0005308,2025-07-17,Incorrect amount,Won by merchant
+CB00131,T0005324,2025-09-03,Incorrect amount,Lost by merchant
+CB00132,T0005401,2025-07-07,Unrecognised transaction,Lost by merchant
+CB00133,T0005414,2025-09-24,Duplicate charge,Lost by merchant
+CB00134,T0005419,2025-05-05,Incorrect amount,Lost by merchant
+CB00135,T0005458,2025-10-29,Duplicate charge,Lost by merchant
+CB00136,T0005472,2025-05-12,Duplicate charge,Won by merchant
+CB00137,T0005475,2025-06-06,Service not received,Pending
+CB00138,T0005528,2025-04-26,Incorrect amount,Pending
+CB00139,T0005558,2025-10-01,Service not received,Won by merchant
+CB00140,T0005567,2025-09-17,Unrecognised transaction,Lost by merchant
+CB00141,T0005583,2025-12-03,Incorrect amount,Won by merchant
+CB00142,T0005589,2025-04-03,Incorrect amount,Won by merchant
+CB00143,T0005606,2025-10-09,Unrecognised transaction,Lost by merchant
+CB00144,T0005697,2025-11-24,Duplicate charge,Lost by merchant
+CB00145,T0005715,2025-02-27,Unrecognised transaction,Won by merchant
+CB00146,T0005745,2025-07-02,Duplicate charge,Won by merchant
+CB00147,T0005769,2025-06-28,Unrecognised transaction,Lost by merchant
+CB00148,T0005818,2026-01-08,Duplicate charge,Pending
+CB00149,T0005825,2025-04-06,Duplicate charge,Won by merchant
+CB00150,T0005837,2026-01-19,Incorrect amount,Won by merchant
+CB00151,T0005864,2025-06-05,Unrecognised transaction,Won by merchant
+CB00152,T0005878,2025-02-15,Unrecognised transaction,Lost by merchant
+CB00153,T0005886,2025-04-09,Duplicate charge,Won by merchant
+CB00154,T0005893,2025-05-26,Unrecognised transaction,Pending
+CB00155,T0005968,2025-08-30,Duplicate charge,Won by merchant
+CB00156,T0006092,2025-09-08,Duplicate charge,Lost by merchant
+CB00157,T0006161,2025-10-13,Incorrect amount,Pending
+CB00158,T0006227,2025-02-07,Duplicate charge,Won by merchant
+CB00159,T0006272,2025-10-25,Duplicate charge,Pending
+CB00160,T0006303,2025-08-23,Duplicate charge,Lost by merchant
+CB00161,T0006338,2025-11-02,Incorrect amount,Won by merchant
+CB00162,T0006402,2025-07-31,Unrecognised transaction,Won by merchant
+CB00163,T0006455,2025-07-30,Duplicate charge,Won by merchant
+CB00164,T0006481,2026-01-01,Duplicate charge,Lost by merchant
+CB00165,T0006497,2025-09-18,Duplicate charge,Won by merchant
+CB00166,T0006510,2025-12-14,Duplicate charge,Won by merchant
+CB00167,T0006599,2026-01-10,Service not received,Won by merchant
+CB00168,T0006638,2025-11-12,Incorrect amount,Lost by merchant
+CB00169,T0006648,2025-10-10,Unrecognised transaction,Pending
+CB00170,T0006660,2025-02-22,Service not received,Lost by merchant
+CB00171,T0006688,2025-08-26,Duplicate charge,Won by merchant
+CB00172,T0006725,2025-05-21,Incorrect amount,Won by merchant
+CB00173,T0006759,2025-04-07,Service not received,Won by merchant
+CB00174,T0006790,2025-04-17,Duplicate charge,Lost by merchant
+CB00175,T0006802,2025-06-11,Incorrect amount,Won by merchant
+CB00176,T0006854,2025-07-24,Unrecognised transaction,Lost by merchant
+CB00177,T0006902,2025-09-16,Unrecognised transaction,Lost by merchant
+CB00178,T0006915,2025-03-19,Service not received,Won by merchant
+CB00179,T0006918,2025-04-15,Incorrect amount,Won by merchant
+CB00180,T0006932,2025-10-30,Unrecognised transaction,Won by merchant
+CB00181,T0006951,2025-03-21,Unrecognised transaction,Won by merchant
+CB00182,T0006979,2025-09-07,Duplicate charge,Lost by merchant
+CB00183,T0007022,2025-05-11,Unrecognised transaction,Won by merchant
+CB00184,T0007092,2025-11-04,Incorrect amount,Won by merchant
+CB00185,T0007094,2025-08-26,Incorrect amount,Lost by merchant
+CB00186,T0007122,2025-11-13,Duplicate charge,Pending
+CB00187,T0007172,2025-08-31,Duplicate charge,Won by merchant
+CB00188,T0007352,2025-09-19,Service not received,Won by merchant
+CB00189,T0007373,2025-01-26,Duplicate charge,Lost by merchant
+CB00190,T0007396,2025-09-20,Service not received,Won by merchant
+CB00191,T0007507,2025-03-11,Duplicate charge,Lost by merchant
+CB00192,T0007534,2025-03-20,Duplicate charge,Lost by merchant
+CB00193,T0007539,2025-04-12,Service not received,Won by merchant
+CB00194,T0007551,2026-01-20,Unrecognised transaction,Lost by merchant
+CB00195,T0007643,2025-03-26,Service not received,Pending
+CB00196,T0007734,2025-05-14,Unrecognised transaction,Won by merchant
+CB00197,T0007755,2025-09-11,Unrecognised transaction,Won by merchant
+CB00198,T0007758,2025-08-05,Duplicate charge,Lost by merchant
+CB00199,T0007770,2025-10-13,Duplicate charge,Lost by merchant
+CB00200,T0007828,2025-04-16,Service not received,Lost by merchant
+CB00201,T0007845,2025-11-02,Duplicate charge,Lost by merchant
+CB00202,T0007848,2025-08-29,Unrecognised transaction,Lost by merchant
+CB00203,T0007856,2025-09-15,Service not received,Lost by merchant
+CB00204,T0007872,2025-11-13,Duplicate charge,Lost by merchant
+CB00205,T0007989,2025-09-05,Incorrect amount,Won by merchant
+CB00206,T0008040,2025-03-18,Duplicate charge,Lost by merchant
+CB00207,T0008042,2025-06-18,Incorrect amount,Lost by merchant
+CB00208,T0008058,2025-06-04,Incorrect amount,Pending
+CB00209,T0008141,2025-05-21,Incorrect amount,Pending
+CB00210,T0008174,2026-02-01,Unrecognised transaction,Won by merchant
+CB00211,T0008192,2025-04-06,Incorrect amount,Pending
+CB00212,T0008255,2025-10-27,Service not received,Lost by merchant
+CB00213,T0008265,2025-11-13,Service not received,Won by merchant
+CB00214,T0008266,2025-09-05,Service not received,Lost by merchant
+CB00215,T0008392,2025-04-06,Duplicate charge,Pending
+CB00216,T0008412,2025-03-11,Incorrect amount,Won by merchant
+CB00217,T0008422,2025-10-28,Unrecognised transaction,Lost by merchant
+CB00218,T0008433,2025-09-18,Unrecognised transaction,Won by merchant
+CB00219,T0008445,2025-12-21,Duplicate charge,Lost by merchant
+CB00220,T0008504,2025-05-04,Service not received,Lost by merchant
+CB00221,T0008599,2025-11-13,Incorrect amount,Pending
+CB00222,T0008644,2025-03-07,Duplicate charge,Pending
+CB00223,T0008665,2025-05-18,Incorrect amount,Lost by merchant
+CB00224,T0008743,2025-09-25,Duplicate charge,Lost by merchant
+CB00225,T0008747,2025-11-17,Duplicate charge,Lost by merchant
+CB00226,T0008751,2025-05-29,Service not received,Pending
+CB00227,T0008778,2025-09-14,Incorrect amount,Lost by merchant
+CB00228,T0009052,2025-05-21,Service not received,Won by merchant
+CB00229,T0009059,2025-09-08,Duplicate charge,Won by merchant
+CB00230,T0009087,2025-07-19,Service not received,Pending
+CB00231,T0009225,2025-11-08,Unrecognised transaction,Won by merchant
+CB00232,T0009274,2025-07-05,Incorrect amount,Won by merchant
+CB00233,T0009275,2025-05-09,Duplicate charge,Lost by merchant
+CB00234,T0009312,2025-11-13,Duplicate charge,Pending
+CB00235,T0009322,2025-07-28,Incorrect amount,Lost by merchant
+CB00236,T0009331,2025-08-15,Duplicate charge,Pending
+CB00237,T0009380,2025-06-22,Duplicate charge,Lost by merchant
+CB00238,T0009414,2025-03-30,Unrecognised transaction,Won by merchant
+CB00239,T0009453,2025-11-06,Duplicate charge,Lost by merchant
+CB00240,T0009485,2025-10-17,Unrecognised transaction,Won by merchant
+CB00241,T0009506,2025-09-28,Service not received,Won by merchant
+CB00242,T0009509,2025-09-15,Incorrect amount,Lost by merchant
+CB00243,T0009554,2025-01-25,Service not received,Lost by merchant
+CB00244,T0009571,2025-07-09,Incorrect amount,Won by merchant
+CB00245,T0009628,2025-07-15,Service not received,Lost by merchant
+CB00246,T0009659,2025-03-19,Incorrect amount,Lost by merchant
+CB00247,T0009677,2025-04-17,Service not received,Won by merchant
+CB00248,T0009851,2025-12-29,Duplicate charge,Won by merchant
+CB00249,T0009877,2025-09-02,Unrecognised transaction,Pending
+CB00250,T0009905,2025-04-15,Duplicate charge,Lost by merchant
+CB00251,T0009975,2025-06-15,Duplicate charge,Won by merchant
+CB00252,T0010042,2025-02-16,Incorrect amount,Lost by merchant
+CB00253,T0010069,2026-02-10,Duplicate charge,Lost by merchant
+CB00254,T0010072,2025-07-10,Unrecognised transaction,Lost by merchant
+CB00255,T0010161,2025-12-05,Duplicate charge,Lost by merchant
+CB00256,T0010179,2026-01-07,Unrecognised transaction,Won by merchant
+CB00257,T0010209,2025-12-30,Duplicate charge,Lost by merchant
+CB00258,T0010221,2026-01-09,Unrecognised transaction,Pending
+CB00259,T0010273,2025-06-19,Unrecognised transaction,Won by merchant
+CB00260,T0010317,2025-08-19,Service not received,Won by merchant
+CB00261,T0010324,2025-12-17,Incorrect amount,Lost by merchant
+CB00262,T0010330,2025-09-17,Duplicate charge,Pending
+CB00263,T0010344,2025-02-02,Unrecognised transaction,Lost by merchant
+CB00264,T0010395,2025-10-01,Incorrect amount,Lost by merchant
+CB00265,T0010406,2025-05-19,Unrecognised transaction,Won by merchant
+CB00266,T0010411,2025-08-07,Unrecognised transaction,Lost by merchant
+CB00267,T0010472,2025-03-24,Incorrect amount,Won by merchant
+CB00268,T0010534,2025-03-06,Duplicate charge,Won by merchant
+CB00269,T0010554,2025-12-07,Service not received,Won by merchant
+CB00270,T0010588,2025-04-19,Duplicate charge,Won by merchant
+CB00271,T0010637,2025-07-06,Incorrect amount,Pending
+CB00272,T0010658,2025-10-22,Service not received,Pending
+CB00273,T0010685,2025-12-02,Unrecognised transaction,Won by merchant
+CB00274,T0010713,2025-03-24,Duplicate charge,Won by merchant
+CB00275,T0010720,2025-09-17,Service not received,Won by merchant
+CB00276,T0010740,2025-11-23,Unrecognised transaction,Won by merchant
+CB00277,T0010781,2025-09-29,Duplicate charge,Won by merchant
+CB00278,T0010835,2025-09-13,Unrecognised transaction,Won by merchant
+CB00279,T0010857,2025-03-11,Unrecognised transaction,Won by merchant
+CB00280,T0010863,2025-02-28,Incorrect amount,Won by merchant
+CB00281,T0010876,2025-10-22,Duplicate charge,Won by merchant
+CB00282,T0010901,2025-04-27,Incorrect amount,Won by merchant
+CB00283,T0011006,2026-01-15,Unrecognised transaction,Won by merchant
+CB00284,T0011033,2025-11-16,Incorrect amount,Lost by merchant
+CB00285,T0011036,2025-03-31,Duplicate charge,Lost by merchant
+CB00286,T0011043,2025-08-08,Incorrect amount,Won by merchant
+CB00287,T0011137,2025-10-18,Incorrect amount,Won by merchant
+CB00288,T0011149,2025-11-12,Unrecognised transaction,Lost by merchant
+CB00289,T0011243,2026-01-13,Duplicate charge,Lost by merchant
+CB00290,T0011315,2025-08-18,Unrecognised transaction,Pending
+CB00291,T0011385,2025-03-28,Unrecognised transaction,Lost by merchant
+CB00292,T0011512,2025-04-11,Unrecognised transaction,Lost by merchant
+CB00293,T0011527,2025-05-04,Unrecognised transaction,Won by merchant
+CB00294,T0011629,2025-10-30,Service not received,Won by merchant
+CB00295,T0011661,2025-03-03,Service not received,Won by merchant
+CB00296,T0011672,2025-04-09,Duplicate charge,Lost by merchant
+CB00297,T0011673,2025-07-10,Incorrect amount,Lost by merchant
+CB00298,T0011740,2025-12-14,Service not received,Lost by merchant
+CB00299,T0011754,2026-01-21,Incorrect amount,Pending
+CB00300,T0011776,2025-05-14,Unrecognised transaction,Lost by merchant
+CB00301,T0011921,2025-10-16,Unrecognised transaction,Lost by merchant
+CB00302,T0011967,2025-05-30,Duplicate charge,Won by merchant
+CB00303,T0011968,2025-06-02,Incorrect amount,Won by merchant
+CB00304,T0011982,2025-06-25,Incorrect amount,Pending
+CB00305,T0012008,2026-01-13,Duplicate charge,Lost by merchant
+CB00306,T0012010,2025-04-11,Unrecognised transaction,Won by merchant
+CB00307,T0012097,2025-02-23,Incorrect amount,Won by merchant
+CB00308,T0012111,2025-06-12,Unrecognised transaction,Won by merchant
+CB00309,T0012202,2025-10-03,Unrecognised transaction,Won by merchant
+CB00310,T0012257,2025-05-26,Incorrect amount,Won by merchant
+CB00311,T0012283,2025-08-25,Incorrect amount,Lost by merchant
+CB00312,T0012335,2025-12-26,Service not received,Pending
+CB00313,T0012345,2025-10-14,Unrecognised transaction,Lost by merchant
+CB00314,T0012377,2026-01-30,Unrecognised transaction,Won by merchant
+CB00315,T0012378,2025-02-18,Incorrect amount,Won by merchant
+CB00316,T0012447,2025-12-04,Duplicate charge,Pending
+CB00317,T0012504,2025-10-24,Service not received,Pending
+CB00318,T0012533,2025-08-08,Unrecognised transaction,Won by merchant
+CB00319,T0012551,2025-07-03,Incorrect amount,Lost by merchant
+CB00320,T0012570,2026-01-06,Unrecognised transaction,Won by merchant
+CB00321,T0012584,2025-08-09,Duplicate charge,Pending
+CB00322,T0012654,2025-08-30,Incorrect amount,Lost by merchant
+CB00323,T0012681,2025-05-17,Incorrect amount,Pending
+CB00324,T0012753,2025-03-24,Duplicate charge,Lost by merchant
+CB00325,T0012781,2025-06-01,Incorrect amount,Won by merchant
+CB00326,T0012899,2025-03-05,Incorrect amount,Pending
+CB00327,T0012903,2025-06-20,Incorrect amount,Pending
+CB00328,T0013004,2025-07-23,Duplicate charge,Pending
+CB00329,T0013069,2026-01-08,Incorrect amount,Lost by merchant
+CB00330,T0013107,2025-05-26,Unrecognised transaction,Won by merchant
+CB00331,T0013136,2025-07-22,Service not received,Won by merchant
+CB00332,T0013151,2025-10-22,Service not received,Lost by merchant
+CB00333,T0013172,2025-05-10,Incorrect amount,Won by merchant
+CB00334,T0013245,2025-04-26,Unrecognised transaction,Won by merchant
+CB00335,T0013294,2025-01-25,Incorrect amount,Lost by merchant
+CB00336,T0013330,2025-12-22,Duplicate charge,Won by merchant
+CB00337,T0013446,2025-11-19,Incorrect amount,Lost by merchant
+CB00338,T0013455,2025-06-15,Service not received,Won by merchant
+CB00339,T0013466,2025-03-24,Unrecognised transaction,Lost by merchant
+CB00340,T0013483,2025-05-19,Duplicate charge,Won by merchant
+CB00341,T0013489,2025-07-07,Duplicate charge,Pending
+CB00342,T0013493,2025-09-15,Duplicate charge,Won by merchant
+CB00343,T0013526,2025-04-07,Service not received,Lost by merchant
+CB00344,T0013551,2025-09-07,Duplicate charge,Won by merchant
+CB00345,T0013575,2026-02-10,Unrecognised transaction,Won by merchant
+CB00346,T0013617,2025-04-23,Unrecognised transaction,Pending
+CB00347,T0013635,2025-08-03,Incorrect amount,Won by merchant
+CB00348,T0013757,2025-06-12,Unrecognised transaction,Lost by merchant
+CB00349,T0013806,2025-10-20,Unrecognised transaction,Pending
+CB00350,T0013832,2025-08-20,Incorrect amount,Won by merchant
+CB00351,T0013875,2026-01-22,Duplicate charge,Won by merchant
+CB00352,T0013879,2025-02-22,Incorrect amount,Won by merchant
+CB00353,T0013884,2025-07-03,Unrecognised transaction,Won by merchant
+CB00354,T0013917,2025-01-15,Service not received,Won by merchant
+CB00355,T0013934,2026-01-30,Unrecognised transaction,Lost by merchant
+CB00356,T0014031,2025-10-15,Duplicate charge,Pending
+CB00357,T0014050,2025-11-27,Unrecognised transaction,Won by merchant
+CB00358,T0014062,2025-09-23,Unrecognised transaction,Won by merchant
+CB00359,T0014125,2025-08-03,Duplicate charge,Won by merchant
+CB00360,T0014163,2025-08-28,Unrecognised transaction,Won by merchant
+CB00361,T0014216,2025-05-02,Service not received,Won by merchant
+CB00362,T0014222,2025-06-16,Duplicate charge,Lost by merchant
+CB00363,T0014343,2025-08-29,Duplicate charge,Won by merchant
+CB00364,T0014355,2025-09-18,Incorrect amount,Lost by merchant
+CB00365,T0014371,2025-10-07,Incorrect amount,Lost by merchant
+CB00366,T0014386,2025-04-24,Incorrect amount,Won by merchant
+CB00367,T0014405,2025-01-24,Unrecognised transaction,Won by merchant
+CB00368,T0014482,2025-08-23,Unrecognised transaction,Won by merchant
+CB00369,T0014485,2025-07-05,Unrecognised transaction,Won by merchant
+CB00370,T0014490,2025-10-16,Service not received,Won by merchant
+CB00371,T0014523,2025-04-28,Service not received,Won by merchant
+CB00372,T0014652,2025-11-28,Unrecognised transaction,Won by merchant
+CB00373,T0014667,2026-01-18,Service not received,Won by merchant
+CB00374,T0014672,2025-07-18,Unrecognised transaction,Won by merchant
+CB00375,T0014708,2025-04-03,Duplicate charge,Won by merchant
+CB00376,T0014797,2025-04-19,Unrecognised transaction,Pending
+CB00377,T0014830,2025-06-30,Duplicate charge,Won by merchant
+CB00378,T0014896,2025-12-30,Service not received,Lost by merchant
+CB00379,T0014940,2025-08-26,Service not received,Won by merchant
+CB00380,T0014997,2025-04-20,Unrecognised transaction,Lost by merchant
+CB00381,T0015091,2026-02-16,Incorrect amount,Won by merchant
+CB00382,T0015149,2025-05-04,Duplicate charge,Won by merchant
+CB00383,T0015169,2025-04-07,Unrecognised transaction,Won by merchant
+CB00384,T0015232,2025-04-22,Unrecognised transaction,Won by merchant
+CB00385,T0015326,2026-01-20,Service not received,Pending
+CB00386,T0015394,2025-11-03,Service not received,Won by merchant
+CB00387,T0015451,2025-04-28,Duplicate charge,Lost by merchant
+CB00388,T0015474,2025-11-26,Service not received,Won by merchant
+CB00389,T0015541,2025-09-13,Duplicate charge,Won by merchant
+CB00390,T0015546,2026-02-17,Incorrect amount,Won by merchant
+CB00391,T0015629,2025-08-30,Incorrect amount,Lost by merchant
+CB00392,T0015688,2025-08-05,Duplicate charge,Lost by merchant
+CB00393,T0015708,2025-05-05,Unrecognised transaction,Lost by merchant
+CB00394,T0015768,2025-06-18,Incorrect amount,Lost by merchant
+CB00395,T0015784,2025-08-25,Incorrect amount,Lost by merchant
+CB00396,T0015905,2025-04-03,Unrecognised transaction,Lost by merchant
+CB00397,T0015911,2025-04-09,Duplicate charge,Won by merchant
+CB00398,T0015939,2025-06-21,Incorrect amount,Won by merchant
+CB00399,T0015970,2026-01-06,Service not received,Lost by merchant
+CB00400,T0016014,2025-02-14,Duplicate charge,Won by merchant
+CB00401,T0016080,2026-01-03,Unrecognised transaction,Won by merchant
+CB00402,T0016167,2025-12-14,Service not received,Lost by merchant
+CB00403,T0016171,2025-11-11,Duplicate charge,Won by merchant
+CB00404,T0016194,2025-09-26,Service not received,Pending
+CB00405,T0016333,2026-01-03,Duplicate charge,Won by merchant
+CB00406,T0016334,2025-06-29,Duplicate charge,Won by merchant
+CB00407,T0016388,2025-07-13,Service not received,Pending
+CB00408,T0016427,2026-01-01,Incorrect amount,Lost by merchant
+CB00409,T0016451,2025-10-30,Duplicate charge,Lost by merchant
+CB00410,T0016490,2025-06-22,Duplicate charge,Won by merchant
+CB00411,T0016504,2026-01-16,Incorrect amount,Won by merchant
+CB00412,T0016520,2025-11-02,Service not received,Won by merchant
+CB00413,T0016523,2025-12-14,Incorrect amount,Won by merchant
+CB00414,T0016528,2025-07-22,Unrecognised transaction,Lost by merchant
+CB00415,T0016530,2025-07-31,Incorrect amount,Pending
+CB00416,T0016616,2026-01-03,Unrecognised transaction,Lost by merchant
+CB00417,T0016684,2025-05-20,Incorrect amount,Lost by merchant
+CB00418,T0016731,2025-02-12,Unrecognised transaction,Won by merchant
+CB00419,T0016777,2025-06-22,Incorrect amount,Lost by merchant
+CB00420,T0016795,2025-06-30,Service not received,Won by merchant
+CB00421,T0016825,2025-12-03,Service not received,Lost by merchant
+CB00422,T0016839,2025-09-26,Unrecognised transaction,Won by merchant
+CB00423,T0016923,2025-08-18,Duplicate charge,Won by merchant
+CB00424,T0016946,2025-11-30,Service not received,Lost by merchant
+CB00425,T0016955,2025-01-30,Service not received,Won by merchant
+CB00426,T0016963,2026-01-23,Incorrect amount,Pending
+CB00427,T0017066,2025-06-13,Unrecognised transaction,Pending
+CB00428,T0017076,2025-02-01,Incorrect amount,Lost by merchant
+CB00429,T0017153,2025-08-05,Duplicate charge,Lost by merchant
+CB00430,T0017183,2025-06-07,Unrecognised transaction,Lost by merchant
+CB00431,T0017191,2025-07-22,Duplicate charge,Won by merchant
+CB00432,T0017204,2025-04-15,Duplicate charge,Lost by merchant
+CB00433,T0017234,2025-07-06,Service not received,Won by merchant
+CB00434,T0017262,2025-10-24,Unrecognised transaction,Pending
+CB00435,T0017267,2025-09-08,Incorrect amount,Lost by merchant
+CB00436,T0017328,2025-08-06,Unrecognised transaction,Lost by merchant
+CB00437,T0017380,2025-02-16,Service not received,Lost by merchant
+CB00438,T0017397,2025-11-19,Unrecognised transaction,Won by merchant
+CB00439,T0017411,2025-02-22,Duplicate charge,Pending
+CB00440,T0017427,2025-11-25,Service not received,Won by merchant
+CB00441,T0017509,2025-04-18,Incorrect amount,Lost by merchant
+CB00442,T0017538,2025-02-10,Service not received,Lost by merchant
+CB00443,T0017640,2025-11-26,Incorrect amount,Won by merchant
+CB00444,T0017767,2025-03-24,Incorrect amount,Lost by merchant
+CB00445,T0017812,2025-08-26,Unrecognised transaction,Pending
+CB00446,T0017905,2026-02-02,Duplicate charge,Lost by merchant
+CB00447,T0017908,2025-06-27,Service not received,Won by merchant
+CB00448,T0017927,2025-11-11,Unrecognised transaction,Pending
+CB00449,T0017976,2025-07-01,Service not received,Won by merchant
+CB00450,T0017992,2026-01-26,Unrecognised transaction,Won by merchant
+CB00451,T0018045,2025-05-28,Unrecognised transaction,Won by merchant
+CB00452,T0018098,2025-01-12,Duplicate charge,Lost by merchant
+CB00453,T0018101,2025-11-08,Unrecognised transaction,Won by merchant
+CB00454,T0018136,2025-09-03,Duplicate charge,Won by merchant
+CB00455,T0018192,2025-02-15,Duplicate charge,Lost by merchant
+CB00456,T0018226,2025-11-24,Incorrect amount,Lost by merchant
+CB00457,T0018245,2025-06-05,Duplicate charge,Lost by merchant
+CB00458,T0018275,2025-07-19,Duplicate charge,Won by merchant
+CB00459,T0018340,2025-03-21,Incorrect amount,Lost by merchant
+CB00460,T0018363,2025-11-03,Service not received,Won by merchant
+CB00461,T0018440,2025-06-28,Incorrect amount,Lost by merchant
+CB00462,T0018453,2025-12-27,Unrecognised transaction,Won by merchant
+CB00463,T0018497,2025-12-10,Duplicate charge,Won by merchant
+CB00464,T0018611,2025-11-28,Service not received,Lost by merchant
+CB00465,T0018624,2026-01-16,Unrecognised transaction,Won by merchant
+CB00466,T0018678,2025-12-26,Duplicate charge,Won by merchant
+CB00467,T0018683,2025-07-20,Service not received,Lost by merchant
+CB00468,T0018789,2025-09-07,Unrecognised transaction,Lost by merchant
+CB00469,T0018811,2025-07-02,Incorrect amount,Pending
+CB00470,T0018819,2026-02-06,Incorrect amount,Won by merchant
+CB00471,T0018913,2025-09-28,Incorrect amount,Won by merchant
+CB00472,T0018923,2025-05-01,Incorrect amount,Won by merchant
+CB00473,T0018926,2025-02-17,Duplicate charge,Pending
+CB00474,T0018948,2025-10-07,Duplicate charge,Lost by merchant
+CB00475,T0018954,2025-11-26,Incorrect amount,Won by merchant
+CB00476,T0019125,2025-07-10,Unrecognised transaction,Won by merchant
+CB00477,T0019170,2025-04-19,Unrecognised transaction,Pending
+CB00478,T0019185,2025-12-09,Service not received,Won by merchant
+CB00479,T0019211,2025-12-08,Unrecognised transaction,Won by merchant
+CB00480,T0019301,2025-03-26,Duplicate charge,Won by merchant
+CB00481,T0019304,2025-02-11,Service not received,Won by merchant
+CB00482,T0019339,2025-08-31,Service not received,Won by merchant
+CB00483,T0019453,2025-02-23,Service not received,Won by merchant
+CB00484,T0019457,2025-03-28,Service not received,Won by merchant
+CB00485,T0019472,2025-12-26,Unrecognised transaction,Won by merchant
+CB00486,T0019544,2026-01-02,Service not received,Won by merchant
+CB00487,T0019562,2025-05-23,Incorrect amount,Lost by merchant
+CB00488,T0019585,2025-10-20,Service not received,Lost by merchant
+CB00489,T0019676,2025-02-26,Incorrect amount,Won by merchant
+CB00490,T0019685,2025-04-28,Duplicate charge,Lost by merchant
+CB00491,T0019727,2025-11-09,Incorrect amount,Pending
+CB00492,T0019765,2025-08-22,Service not received,Won by merchant
+CB00493,T0019825,2025-04-17,Incorrect amount,Won by merchant
+CB00494,T0019982,2025-03-26,Incorrect amount,Lost by merchant
+CB00495,T0020012,2025-11-12,Unrecognised transaction,Lost by merchant
+CB00496,T0020189,2025-12-15,Duplicate charge,Pending
+CB00497,T0020233,2025-09-04,Service not received,Lost by merchant
+CB00498,T0020234,2025-04-22,Duplicate charge,Won by merchant
+CB00499,T0020247,2025-01-14,Duplicate charge,Lost by merchant
+CB00500,T0020296,2025-07-07,Unrecognised transaction,Won by merchant
+CB00501,T0020384,2025-11-23,Service not received,Lost by merchant
+CB00502,T0020446,2025-05-13,Service not received,Lost by merchant
+CB00503,T0020490,2025-06-25,Incorrect amount,Won by merchant
+CB00504,T0020493,2025-11-03,Duplicate charge,Won by merchant
+CB00505,T0020533,2025-08-05,Duplicate charge,Lost by merchant
+CB00506,T0020569,2025-05-12,Service not received,Won by merchant
+CB00507,T0020574,2025-05-19,Incorrect amount,Pending
+CB00508,T0020591,2026-02-05,Unrecognised transaction,Lost by merchant
+CB00509,T0020709,2025-08-27,Service not received,Won by merchant
+CB00510,T0020756,2025-08-04,Unrecognised transaction,Lost by merchant
+CB00511,T0020757,2025-02-09,Duplicate charge,Won by merchant
+CB00512,T0020861,2025-11-11,Service not received,Pending
+CB00513,T0020945,2025-05-17,Duplicate charge,Lost by merchant
+CB00514,T0020959,2025-11-24,Duplicate charge,Lost by merchant
+CB00515,T0020982,2025-03-06,Duplicate charge,Won by merchant
+CB00516,T0020995,2025-06-08,Incorrect amount,Lost by merchant
+CB00517,T0021034,2025-12-03,Service not received,Lost by merchant
+CB00518,T0021048,2025-04-20,Service not received,Lost by merchant
+CB00519,T0021222,2026-02-02,Duplicate charge,Won by merchant
+CB00520,T0021245,2025-10-16,Duplicate charge,Lost by merchant
+CB00521,T0021323,2025-01-28,Service not received,Lost by merchant
+CB00522,T0021365,2025-01-19,Unrecognised transaction,Lost by merchant
+CB00523,T0021518,2025-10-08,Duplicate charge,Won by merchant
+CB00524,T0021528,2025-09-02,Unrecognised transaction,Pending
+CB00525,T0021532,2025-12-17,Service not received,Won by merchant
+CB00526,T0021540,2026-01-01,Unrecognised transaction,Lost by merchant
+CB00527,T0021645,2026-01-08,Incorrect amount,Won by merchant
+CB00528,T0021647,2025-05-05,Duplicate charge,Pending
+CB00529,T0021703,2025-09-25,Incorrect amount,Lost by merchant
+CB00530,T0021755,2025-07-05,Incorrect amount,Lost by merchant
+CB00531,T0021857,2025-12-17,Incorrect amount,Lost by merchant
+CB00532,T0021865,2026-01-12,Service not received,Lost by merchant
+CB00533,T0021897,2025-06-28,Duplicate charge,Won by merchant
+CB00534,T0021953,2025-06-10,Unrecognised transaction,Won by merchant
+CB00535,T0021998,2025-02-08,Service not received,Lost by merchant
+CB00536,T0022133,2025-02-22,Duplicate charge,Won by merchant
+CB00537,T0022192,2025-03-24,Unrecognised transaction,Won by merchant
+CB00538,T0022293,2025-06-15,Duplicate charge,Won by merchant
+CB00539,T0022298,2025-12-17,Unrecognised transaction,Lost by merchant
+CB00540,T0022300,2025-03-08,Unrecognised transaction,Pending
+CB00541,T0022304,2025-03-07,Unrecognised transaction,Lost by merchant
+CB00542,T0022325,2025-06-02,Unrecognised transaction,Lost by merchant
+CB00543,T0022339,2025-12-26,Incorrect amount,Pending
+CB00544,T0022368,2025-02-02,Incorrect amount,Won by merchant
+CB00545,T0022396,2025-07-07,Unrecognised transaction,Pending
+CB00546,T0022407,2025-07-11,Incorrect amount,Won by merchant
+CB00547,T0022502,2025-05-06,Unrecognised transaction,Won by merchant
+CB00548,T0022510,2025-06-16,Duplicate charge,Lost by merchant
+CB00549,T0022516,2025-07-22,Service not received,Lost by merchant
+CB00550,T0022575,2025-10-25,Service not received,Lost by merchant
+CB00551,T0022632,2026-01-29,Unrecognised transaction,Won by merchant
+CB00552,T0022637,2025-12-25,Incorrect amount,Pending
+CB00553,T0022693,2025-09-23,Duplicate charge,Won by merchant
+CB00554,T0022741,2025-08-12,Incorrect amount,Pending
+CB00555,T0022755,2025-09-22,Duplicate charge,Lost by merchant
+CB00556,T0022843,2025-10-19,Duplicate charge,Won by merchant
+CB00557,T0022907,2025-03-09,Unrecognised transaction,Lost by merchant
+CB00558,T0022940,2026-01-15,Service not received,Pending
+CB00559,T0022954,2025-02-17,Duplicate charge,Lost by merchant
+CB00560,T0022989,2025-01-28,Unrecognised transaction,Won by merchant
+CB00561,T0023021,2025-08-14,Unrecognised transaction,Lost by merchant
+CB00562,T0023059,2025-07-26,Unrecognised transaction,Lost by merchant
+CB00563,T0023199,2025-09-13,Duplicate charge,Won by merchant
+CB00564,T0023236,2025-11-24,Unrecognised transaction,Lost by merchant
+CB00565,T0023251,2025-06-03,Duplicate charge,Won by merchant
+CB00566,T0023268,2025-04-26,Incorrect amount,Lost by merchant
+CB00567,T0023274,2025-12-04,Duplicate charge,Pending
+CB00568,T0023275,2025-09-03,Incorrect amount,Lost by merchant
+CB00569,T0023336,2025-04-29,Unrecognised transaction,Won by merchant
+CB00570,T0023361,2026-01-29,Service not received,Lost by merchant
+CB00571,T0023388,2025-08-06,Duplicate charge,Lost by merchant
+CB00572,T0023525,2025-09-14,Service not received,Won by merchant
+CB00573,T0023554,2025-08-06,Service not received,Lost by merchant
+CB00574,T0023555,2025-04-29,Service not received,Lost by merchant
+CB00575,T0023567,2025-07-28,Duplicate charge,Won by merchant
+CB00576,T0023568,2025-10-26,Unrecognised transaction,Lost by merchant
+CB00577,T0023601,2025-05-06,Incorrect amount,Won by merchant
+CB00578,T0023717,2025-03-25,Service not received,Pending
+CB00579,T0023778,2025-05-28,Duplicate charge,Won by merchant
+CB00580,T0023800,2025-04-03,Incorrect amount,Won by merchant
+CB00581,T0023824,2025-06-27,Incorrect amount,Won by merchant
+CB00582,T0023867,2026-01-04,Service not received,Pending
+CB00583,T0023908,2025-10-26,Service not received,Lost by merchant
+CB00584,T0023955,2025-10-29,Unrecognised transaction,Won by merchant
+CB00585,T0024016,2025-05-07,Duplicate charge,Won by merchant
+CB00586,T0024022,2025-12-25,Service not received,Won by merchant
+CB00587,T0024081,2025-04-23,Incorrect amount,Won by merchant
+CB00588,T0024098,2025-04-01,Service not received,Won by merchant
+CB00589,T0024128,2026-02-06,Incorrect amount,Won by merchant
+CB00590,T0024165,2025-02-20,Unrecognised transaction,Lost by merchant
+CB00591,T0024260,2025-11-24,Service not received,Lost by merchant
+CB00592,T0024262,2025-03-03,Service not received,Lost by merchant
+CB00593,T0024294,2025-04-18,Service not received,Lost by merchant
+CB00594,T0024300,2025-10-30,Unrecognised transaction,Lost by merchant
+CB00595,T0024393,2025-10-20,Duplicate charge,Won by merchant
+CB00596,T0024429,2025-07-03,Unrecognised transaction,Won by merchant
+CB00597,T0024523,2025-04-20,Unrecognised transaction,Pending
+CB00598,T0024531,2026-02-03,Incorrect amount,Lost by merchant
+CB00599,T0024560,2025-05-11,Duplicate charge,Pending
+CB00600,T0024596,2025-11-10,Unrecognised transaction,Won by merchant
+CB00601,T0024636,2025-10-04,Incorrect amount,Pending
+CB00602,T0024642,2025-03-06,Unrecognised transaction,Lost by merchant
+CB00603,T0024663,2025-06-25,Duplicate charge,Won by merchant
+CB00604,T0024715,2025-02-21,Service not received,Lost by merchant
+CB00605,T0024771,2025-10-29,Duplicate charge,Won by merchant
+CB00606,T0024775,2025-05-01,Incorrect amount,Won by merchant
+CB00607,T0024791,2026-01-10,Unrecognised transaction,Won by merchant
+CB00608,T0024846,2025-12-11,Duplicate charge,Won by merchant
+CB00609,T0024872,2025-09-13,Duplicate charge,Lost by merchant
+CB00610,T0024878,2025-03-13,Service not received,Lost by merchant
+CB00611,T0024909,2025-04-26,Unrecognised transaction,Pending
+CB00612,T0024941,2025-04-08,Duplicate charge,Pending
+CB00613,T0024967,2025-02-15,Duplicate charge,Lost by merchant
+CB00614,T0025030,2025-05-29,Service not received,Won by merchant
+CB00615,T0025060,2025-07-28,Duplicate charge,Won by merchant
+CB00616,T0025062,2025-08-02,Unrecognised transaction,Lost by merchant
+CB00617,T0025063,2025-03-12,Service not received,Lost by merchant
+CB00618,T0025106,2025-11-08,Incorrect amount,Won by merchant
+CB00619,T0025131,2025-06-02,Service not received,Pending
+CB00620,T0025203,2025-10-07,Duplicate charge,Won by merchant
+CB00621,T0025315,2025-07-15,Incorrect amount,Pending
+CB00622,T0025360,2025-08-11,Service not received,Pending
+CB00623,T0025368,2025-12-15,Service not received,Pending
+CB00624,T0025399,2025-10-17,Incorrect amount,Lost by merchant
+CB00625,T0025570,2025-06-04,Duplicate charge,Won by merchant
+CB00626,T0025632,2025-01-27,Unrecognised transaction,Lost by merchant
+CB00627,T0025639,2025-04-25,Unrecognised transaction,Won by merchant
+CB00628,T0025647,2025-03-26,Service not received,Won by merchant
+CB00629,T0025653,2025-06-09,Incorrect amount,Lost by merchant
+CB00630,T0025665,2025-03-31,Duplicate charge,Lost by merchant
+CB00631,T0025690,2025-09-23,Incorrect amount,Lost by merchant
+CB00632,T0025697,2026-02-05,Incorrect amount,Lost by merchant
+CB00633,T0025781,2026-01-29,Duplicate charge,Pending
+CB00634,T0025827,2025-04-12,Duplicate charge,Won by merchant
+CB00635,T0025832,2025-03-14,Service not received,Won by merchant
+CB00636,T0025899,2025-01-29,Duplicate charge,Pending
+CB00637,T0025941,2025-09-01,Service not received,Won by merchant
+CB00638,T0026016,2025-11-12,Service not received,Won by merchant
+CB00639,T0026021,2025-12-16,Unrecognised transaction,Lost by merchant
+CB00640,T0026034,2025-09-18,Incorrect amount,Pending
+CB00641,T0026081,2025-04-18,Duplicate charge,Won by merchant
+CB00642,T0026085,2025-02-28,Service not received,Lost by merchant
+CB00643,T0026189,2025-11-15,Service not received,Won by merchant
+CB00644,T0026233,2025-07-20,Service not received,Won by merchant
+CB00645,T0026386,2025-05-24,Service not received,Lost by merchant
+CB00646,T0026421,2025-04-14,Service not received,Won by merchant
+CB00647,T0026426,2025-04-11,Unrecognised transaction,Lost by merchant
+CB00648,T0026440,2025-10-05,Unrecognised transaction,Pending
+CB00649,T0026485,2026-02-25,Unrecognised transaction,Lost by merchant
+CB00650,T0026513,2025-02-14,Duplicate charge,Lost by merchant
+CB00651,T0026517,2025-08-16,Service not received,Won by merchant
+CB00652,T0026526,2025-02-22,Unrecognised transaction,Pending
+CB00653,T0026655,2025-11-19,Service not received,Lost by merchant
+CB00654,T0026881,2025-04-22,Duplicate charge,Pending
+CB00655,T0026931,2025-11-21,Service not received,Won by merchant
+CB00656,T0026953,2025-02-20,Unrecognised transaction,Won by merchant
+CB00657,T0026971,2025-07-06,Incorrect amount,Won by merchant
+CB00658,T0027028,2025-06-05,Unrecognised transaction,Won by merchant
+CB00659,T0027103,2025-04-15,Unrecognised transaction,Won by merchant
+CB00660,T0027114,2025-06-18,Incorrect amount,Pending
+CB00661,T0027182,2025-06-14,Incorrect amount,Pending
+CB00662,T0027186,2025-06-15,Unrecognised transaction,Pending
+CB00663,T0027221,2025-05-04,Service not received,Won by merchant
+CB00664,T0027248,2025-09-22,Duplicate charge,Won by merchant
+CB00665,T0027354,2025-10-19,Unrecognised transaction,Lost by merchant
+CB00666,T0027418,2025-11-20,Incorrect amount,Lost by merchant
+CB00667,T0027468,2025-04-05,Duplicate charge,Won by merchant
+CB00668,T0027484,2025-05-09,Unrecognised transaction,Pending
+CB00669,T0027496,2025-10-13,Incorrect amount,Won by merchant
+CB00670,T0027511,2025-09-25,Service not received,Won by merchant
+CB00671,T0027527,2025-06-28,Unrecognised transaction,Pending
+CB00672,T0027587,2025-01-31,Unrecognised transaction,Won by merchant
+CB00673,T0027634,2025-12-19,Unrecognised transaction,Won by merchant
+CB00674,T0027635,2025-05-05,Incorrect amount,Lost by merchant
+CB00675,T0027664,2025-08-24,Service not received,Won by merchant
+CB00676,T0027704,2026-01-05,Duplicate charge,Lost by merchant
+CB00677,T0027755,2025-11-18,Service not received,Won by merchant
+CB00678,T0027763,2025-05-07,Duplicate charge,Lost by merchant
+CB00679,T0027782,2026-01-12,Duplicate charge,Pending
+CB00680,T0027814,2025-11-29,Duplicate charge,Lost by merchant
+CB00681,T0027852,2025-09-15,Unrecognised transaction,Lost by merchant
+CB00682,T0027881,2025-11-12,Service not received,Won by merchant
+CB00683,T0027919,2025-10-25,Incorrect amount,Won by merchant
+CB00684,T0027935,2025-04-11,Duplicate charge,Lost by merchant
+CB00685,T0027937,2025-09-06,Unrecognised transaction,Lost by merchant
+CB00686,T0027954,2025-11-18,Incorrect amount,Lost by merchant
+CB00687,T0027956,2025-03-15,Unrecognised transaction,Won by merchant
+CB00688,T0028049,2025-01-29,Duplicate charge,Won by merchant
+CB00689,T0028055,2025-05-08,Unrecognised transaction,Lost by merchant
+CB00690,T0028100,2025-07-22,Incorrect amount,Lost by merchant
+CB00691,T0028120,2025-04-01,Service not received,Won by merchant
+CB00692,T0028184,2025-09-20,Duplicate charge,Pending
+CB00693,T0028196,2025-10-05,Incorrect amount,Lost by merchant
+CB00694,T0028218,2025-08-30,Incorrect amount,Lost by merchant
+CB00695,T0028237,2025-05-13,Incorrect amount,Lost by merchant
+CB00696,T0028250,2025-07-07,Service not received,Pending
+CB00697,T0028308,2025-09-07,Duplicate charge,Lost by merchant
+CB00698,T0028327,2025-06-15,Service not received,Lost by merchant
+CB00699,T0028356,2025-02-24,Unrecognised transaction,Lost by merchant
+CB00700,T0028358,2025-05-21,Duplicate charge,Lost by merchant
+CB00701,T0028386,2025-12-22,Duplicate charge,Won by merchant
+CB00702,T0028430,2025-04-26,Service not received,Won by merchant
+CB00703,T0028543,2025-11-22,Service not received,Pending
+CB00704,T0028544,2025-05-16,Unrecognised transaction,Pending
+CB00705,T0028551,2025-04-10,Service not received,Won by merchant
+CB00706,T0028553,2026-01-25,Incorrect amount,Won by merchant
+CB00707,T0028627,2025-03-06,Unrecognised transaction,Won by merchant
+CB00708,T0028674,2025-12-09,Duplicate charge,Won by merchant
+CB00709,T0028687,2025-04-19,Duplicate charge,Pending
+CB00710,T0028770,2025-04-08,Incorrect amount,Won by merchant
+CB00711,T0028791,2025-12-09,Incorrect amount,Lost by merchant
+CB00712,T0028824,2025-05-01,Service not received,Lost by merchant
+CB00713,T0028862,2025-04-13,Service not received,Pending
+CB00714,T0028967,2025-06-26,Incorrect amount,Won by merchant
+CB00715,T0029035,2025-10-27,Incorrect amount,Lost by merchant
+CB00716,T0029056,2025-11-01,Unrecognised transaction,Won by merchant
+CB00717,T0029072,2025-11-13,Unrecognised transaction,Won by merchant
+CB00718,T0029116,2025-04-05,Duplicate charge,Lost by merchant
+CB00719,T0029167,2025-12-28,Service not received,Lost by merchant
+CB00720,T0029192,2025-09-20,Duplicate charge,Lost by merchant
+CB00721,T0029217,2025-12-20,Incorrect amount,Lost by merchant
+CB00722,T0029235,2025-06-17,Duplicate charge,Won by merchant
+CB00723,T0029265,2025-07-31,Incorrect amount,Won by merchant
+CB00724,T0029268,2026-01-28,Incorrect amount,Won by merchant
+CB00725,T0029329,2025-12-17,Unrecognised transaction,Pending
+CB00726,T0029381,2025-04-09,Incorrect amount,Won by merchant
+CB00727,T0029388,2025-06-06,Service not received,Lost by merchant
+CB00728,T0029411,2025-08-05,Service not received,Lost by merchant
+CB00729,T0029467,2025-02-14,Incorrect amount,Won by merchant
+CB00730,T0029487,2025-08-14,Incorrect amount,Won by merchant
+CB00731,T0029537,2025-11-06,Unrecognised transaction,Won by merchant
+CB00732,T0029590,2025-05-09,Service not received,Pending
+CB00733,T0029603,2025-06-26,Service not received,Lost by merchant
+CB00734,T0029631,2025-04-05,Duplicate charge,Won by merchant
+CB00735,T0029659,2025-06-04,Unrecognised transaction,Won by merchant
+CB00736,T0029686,2026-01-02,Incorrect amount,Lost by merchant
+CB00737,T0029762,2025-05-15,Incorrect amount,Pending
+CB00738,T0029768,2025-04-04,Duplicate charge,Lost by merchant
+CB00739,T0029931,2025-07-06,Duplicate charge,Lost by merchant
+CB00740,T0029945,2025-06-19,Incorrect amount,Lost by merchant
+CB00741,T0029984,2025-09-13,Service not received,Lost by merchant
+CB00742,T0030079,2025-03-18,Service not received,Won by merchant
+CB00743,T0030155,2026-02-15,Service not received,Won by merchant
+CB00744,T0030177,2025-03-17,Duplicate charge,Won by merchant
+CB00745,T0030201,2026-01-06,Service not received,Lost by merchant
+CB00746,T0030241,2025-11-26,Service not received,Won by merchant
+CB00747,T0030298,2025-06-04,Service not received,Lost by merchant
+CB00748,T0030299,2025-09-22,Incorrect amount,Lost by merchant
+CB00749,T0030319,2025-04-03,Service not received,Pending
+CB00750,T0030321,2025-09-15,Service not received,Lost by merchant
+CB00751,T0030357,2025-04-06,Incorrect amount,Lost by merchant
+CB00752,T0030468,2025-05-08,Incorrect amount,Lost by merchant
+CB00753,T0030522,2025-09-30,Service not received,Lost by merchant
+CB00754,T0030524,2025-09-01,Duplicate charge,Pending
+CB00755,T0030570,2025-08-20,Incorrect amount,Won by merchant
+CB00756,T0030575,2025-12-22,Incorrect amount,Lost by merchant
+CB00757,T0030604,2025-09-26,Incorrect amount,Lost by merchant
+CB00758,T0030614,2025-03-06,Duplicate charge,Won by merchant
+CB00759,T0030640,2025-12-21,Unrecognised transaction,Lost by merchant
+CB00760,T0030645,2025-06-06,Service not received,Won by merchant
+CB00761,T0030667,2025-03-29,Incorrect amount,Won by merchant
+CB00762,T0030716,2025-11-22,Duplicate charge,Won by merchant
+CB00763,T0030753,2025-08-18,Duplicate charge,Won by merchant
+CB00764,T0030757,2025-02-06,Unrecognised transaction,Lost by merchant
+CB00765,T0030861,2025-04-02,Service not received,Won by merchant
+CB00766,T0030905,2025-11-20,Unrecognised transaction,Lost by merchant
+CB00767,T0030972,2025-05-24,Duplicate charge,Lost by merchant
+CB00768,T0030995,2025-03-12,Incorrect amount,Won by merchant
+CB00769,T0031026,2025-12-04,Incorrect amount,Won by merchant
+CB00770,T0031043,2025-10-31,Service not received,Won by merchant
+CB00771,T0031198,2025-04-13,Service not received,Won by merchant
+CB00772,T0031213,2025-12-28,Incorrect amount,Pending
+CB00773,T0031261,2025-04-03,Service not received,Won by merchant
+CB00774,T0031280,2025-08-22,Unrecognised transaction,Lost by merchant
+CB00775,T0031291,2025-03-26,Service not received,Won by merchant
+CB00776,T0031386,2025-07-08,Service not received,Lost by merchant
+CB00777,T0031407,2025-09-20,Incorrect amount,Pending
+CB00778,T0031418,2025-06-28,Incorrect amount,Pending
+CB00779,T0031420,2025-03-25,Incorrect amount,Pending
+CB00780,T0031486,2025-10-09,Service not received,Won by merchant
+CB00781,T0031551,2025-03-06,Duplicate charge,Lost by merchant
+CB00782,T0031563,2025-11-29,Duplicate charge,Won by merchant
+CB00783,T0031570,2025-07-20,Unrecognised transaction,Won by merchant
+CB00784,T0031573,2025-07-18,Duplicate charge,Won by merchant
+CB00785,T0031731,2025-04-08,Unrecognised transaction,Lost by merchant
+CB00786,T0031812,2025-02-08,Duplicate charge,Lost by merchant
+CB00787,T0031822,2025-06-23,Duplicate charge,Won by merchant
+CB00788,T0032003,2025-10-21,Incorrect amount,Won by merchant
+CB00789,T0032007,2025-10-22,Unrecognised transaction,Lost by merchant
+CB00790,T0032041,2025-03-03,Service not received,Lost by merchant
+CB00791,T0032050,2025-05-31,Incorrect amount,Won by merchant
+CB00792,T0032106,2025-04-06,Unrecognised transaction,Won by merchant
+CB00793,T0032121,2025-04-23,Duplicate charge,Won by merchant
+CB00794,T0032149,2025-12-05,Duplicate charge,Lost by merchant
+CB00795,T0032153,2026-01-02,Duplicate charge,Lost by merchant
+CB00796,T0032154,2026-02-08,Service not received,Lost by merchant
+CB00797,T0032168,2026-01-31,Unrecognised transaction,Lost by merchant
+CB00798,T0032233,2025-09-25,Unrecognised transaction,Pending
+CB00799,T0032235,2025-09-25,Service not received,Won by merchant
+CB00800,T0032274,2025-01-21,Incorrect amount,Won by merchant
+CB00801,T0032288,2025-09-13,Incorrect amount,Won by merchant
+CB00802,T0032302,2025-09-23,Incorrect amount,Lost by merchant
+CB00803,T0032344,2025-10-28,Service not received,Lost by merchant
+CB00804,T0032516,2025-04-09,Service not received,Lost by merchant
+CB00805,T0032517,2025-09-10,Incorrect amount,Lost by merchant
+CB00806,T0032539,2025-06-15,Incorrect amount,Won by merchant
+CB00807,T0032554,2025-05-22,Unrecognised transaction,Won by merchant
+CB00808,T0032622,2025-08-15,Service not received,Won by merchant
+CB00809,T0032672,2025-09-19,Duplicate charge,Lost by merchant
+CB00810,T0032696,2025-03-07,Service not received,Lost by merchant
+CB00811,T0032764,2025-02-15,Service not received,Won by merchant
+CB00812,T0032773,2025-11-04,Service not received,Won by merchant
+CB00813,T0032774,2025-05-03,Service not received,Pending
+CB00814,T0032807,2025-12-16,Service not received,Won by merchant
+CB00815,T0032822,2025-05-14,Incorrect amount,Lost by merchant
+CB00816,T0032854,2025-04-08,Service not received,Won by merchant
+CB00817,T0032868,2026-01-10,Service not received,Lost by merchant
+CB00818,T0032877,2025-12-06,Unrecognised transaction,Lost by merchant
+CB00819,T0032943,2025-03-23,Incorrect amount,Lost by merchant
+CB00820,T0033026,2025-06-06,Unrecognised transaction,Lost by merchant
+CB00821,T0033174,2025-05-10,Service not received,Lost by merchant
+CB00822,T0033177,2025-04-27,Duplicate charge,Pending
+CB00823,T0033277,2025-01-30,Incorrect amount,Pending
+CB00824,T0033310,2026-01-21,Unrecognised transaction,Lost by merchant
+CB00825,T0033390,2025-01-25,Service not received,Lost by merchant
+CB00826,T0033402,2025-09-18,Incorrect amount,Pending
+CB00827,T0033424,2025-11-01,Service not received,Lost by merchant
+CB00828,T0033497,2025-11-17,Duplicate charge,Won by merchant
+CB00829,T0033498,2025-05-19,Unrecognised transaction,Lost by merchant
+CB00830,T0033504,2025-10-17,Incorrect amount,Won by merchant
+CB00831,T0033523,2025-11-24,Duplicate charge,Lost by merchant
+CB00832,T0033526,2025-07-14,Incorrect amount,Won by merchant
+CB00833,T0033539,2025-09-12,Incorrect amount,Won by merchant
+CB00834,T0033549,2025-05-21,Incorrect amount,Won by merchant
+CB00835,T0033634,2025-05-16,Duplicate charge,Lost by merchant
+CB00836,T0033908,2025-04-10,Service not received,Won by merchant
+CB00837,T0033929,2025-12-03,Incorrect amount,Lost by merchant
+CB00838,T0033939,2025-11-30,Duplicate charge,Won by merchant
+CB00839,T0034031,2025-12-21,Unrecognised transaction,Lost by merchant
+CB00840,T0034084,2025-02-27,Unrecognised transaction,Lost by merchant
+CB00841,T0034097,2025-12-01,Unrecognised transaction,Won by merchant
+CB00842,T0034110,2025-07-28,Incorrect amount,Won by merchant
+CB00843,T0034334,2025-07-25,Incorrect amount,Lost by merchant
+CB00844,T0034406,2025-06-27,Service not received,Won by merchant
+CB00845,T0034439,2025-07-03,Service not received,Pending
+CB00846,T0034516,2025-02-05,Unrecognised transaction,Lost by merchant
+CB00847,T0034578,2025-07-30,Duplicate charge,Won by merchant
+CB00848,T0034597,2025-09-15,Incorrect amount,Won by merchant
+CB00849,T0034670,2025-05-04,Unrecognised transaction,Won by merchant
+CB00850,T0034735,2025-12-19,Incorrect amount,Won by merchant
+CB00851,T0034750,2025-06-25,Incorrect amount,Lost by merchant
+CB00852,T0034808,2025-02-15,Incorrect amount,Won by merchant
+CB00853,T0034812,2025-08-30,Service not received,Won by merchant
+CB00854,T0034822,2025-05-06,Unrecognised transaction,Lost by merchant
+CB00855,T0034825,2025-10-02,Duplicate charge,Pending
+CB00856,T0034861,2025-07-21,Incorrect amount,Won by merchant
+CB00857,T0034956,2026-02-17,Service not received,Won by merchant
+CB00858,T0035048,2025-10-29,Duplicate charge,Won by merchant
+CB00859,T0035055,2025-09-15,Service not received,Won by merchant
+CB00860,T0035080,2025-08-18,Duplicate charge,Won by merchant
+CB00861,T0035095,2025-04-05,Service not received,Lost by merchant
+CB00862,T0035107,2026-02-06,Unrecognised transaction,Lost by merchant
+CB00863,T0035284,2025-02-27,Duplicate charge,Lost by merchant
+CB00864,T0035331,2025-09-11,Service not received,Pending
+CB00865,T0035340,2025-08-29,Unrecognised transaction,Won by merchant
+CB00866,T0035590,2025-10-06,Incorrect amount,Lost by merchant
+CB00867,T0035674,2025-08-25,Service not received,Won by merchant
+CB00868,T0035711,2025-10-03,Duplicate charge,Won by merchant
+CB00869,T0035758,2025-08-06,Unrecognised transaction,Won by merchant
+CB00870,T0035760,2025-06-07,Incorrect amount,Won by merchant
+CB00871,T0035822,2025-12-20,Service not received,Pending
+CB00872,T0035907,2025-06-25,Incorrect amount,Won by merchant
+CB00873,T0036033,2025-04-25,Duplicate charge,Pending
+CB00874,T0036041,2025-10-23,Service not received,Lost by merchant
+CB00875,T0036046,2025-11-23,Unrecognised transaction,Won by merchant
+CB00876,T0036063,2025-09-19,Incorrect amount,Pending
+CB00877,T0036104,2025-03-08,Service not received,Lost by merchant
+CB00878,T0036113,2025-12-10,Duplicate charge,Won by merchant
+CB00879,T0036143,2025-07-15,Unrecognised transaction,Lost by merchant
+CB00880,T0036158,2025-12-14,Service not received,Won by merchant
+CB00881,T0036159,2025-02-18,Duplicate charge,Lost by merchant
+CB00882,T0036181,2025-10-19,Unrecognised transaction,Pending
+CB00883,T0036189,2025-05-31,Unrecognised transaction,Lost by merchant
+CB00884,T0036193,2025-02-23,Unrecognised transaction,Lost by merchant
+CB00885,T0036232,2025-10-04,Service not received,Won by merchant
+CB00886,T0036235,2025-11-30,Incorrect amount,Pending
+CB00887,T0036256,2025-02-10,Incorrect amount,Won by merchant
+CB00888,T0036259,2025-03-27,Duplicate charge,Won by merchant
+CB00889,T0036273,2025-03-31,Incorrect amount,Won by merchant
+CB00890,T0036288,2025-07-01,Service not received,Lost by merchant
+CB00891,T0036365,2026-02-03,Duplicate charge,Pending
+CB00892,T0036389,2026-01-15,Service not received,Won by merchant
+CB00893,T0036402,2025-02-02,Unrecognised transaction,Lost by merchant
+CB00894,T0036430,2025-09-04,Incorrect amount,Lost by merchant
+CB00895,T0036433,2025-03-25,Duplicate charge,Pending
+CB00896,T0036494,2025-08-05,Incorrect amount,Won by merchant
+CB00897,T0036576,2025-11-24,Unrecognised transaction,Lost by merchant
+CB00898,T0036636,2025-04-19,Duplicate charge,Lost by merchant
+CB00899,T0036649,2025-11-07,Duplicate charge,Won by merchant
+CB00900,T0036664,2025-04-27,Service not received,Pending
+CB00901,T0036766,2026-01-21,Incorrect amount,Lost by merchant
+CB00902,T0036771,2025-09-04,Duplicate charge,Pending
+CB00903,T0036804,2025-06-23,Unrecognised transaction,Lost by merchant
+CB00904,T0036898,2025-12-10,Duplicate charge,Lost by merchant
+CB00905,T0036912,2025-12-18,Unrecognised transaction,Won by merchant
+CB00906,T0036929,2025-05-10,Incorrect amount,Lost by merchant
+CB00907,T0036993,2025-12-05,Service not received,Lost by merchant
+CB00908,T0037029,2025-03-05,Duplicate charge,Lost by merchant
+CB00909,T0037082,2025-12-20,Duplicate charge,Won by merchant
+CB00910,T0037101,2025-05-22,Incorrect amount,Pending
+CB00911,T0037102,2026-01-14,Incorrect amount,Won by merchant
+CB00912,T0037122,2025-07-31,Service not received,Lost by merchant
+CB00913,T0037159,2026-01-25,Service not received,Lost by merchant
+CB00914,T0037194,2025-02-28,Incorrect amount,Lost by merchant
+CB00915,T0037213,2025-04-27,Unrecognised transaction,Won by merchant
+CB00916,T0037215,2025-07-08,Duplicate charge,Lost by merchant
+CB00917,T0037259,2025-08-19,Unrecognised transaction,Lost by merchant
+CB00918,T0037269,2026-01-07,Service not received,Lost by merchant
+CB00919,T0037296,2025-08-16,Service not received,Won by merchant
+CB00920,T0037374,2025-01-26,Incorrect amount,Won by merchant
+CB00921,T0037419,2025-12-10,Duplicate charge,Lost by merchant
+CB00922,T0037431,2025-04-29,Unrecognised transaction,Lost by merchant
+CB00923,T0037466,2025-07-26,Duplicate charge,Lost by merchant
+CB00924,T0037514,2025-06-24,Duplicate charge,Won by merchant
+CB00925,T0037531,2025-10-28,Incorrect amount,Lost by merchant
+CB00926,T0037595,2025-09-06,Unrecognised transaction,Lost by merchant
+CB00927,T0037708,2025-06-13,Incorrect amount,Pending
+CB00928,T0037737,2025-10-15,Service not received,Lost by merchant
+CB00929,T0037749,2025-04-10,Unrecognised transaction,Won by merchant
+CB00930,T0037780,2025-06-23,Duplicate charge,Lost by merchant
+CB00931,T0037781,2025-04-26,Service not received,Won by merchant
+CB00932,T0037787,2025-07-31,Service not received,Lost by merchant
+CB00933,T0037841,2025-11-25,Unrecognised transaction,Lost by merchant
+CB00934,T0037848,2025-03-30,Incorrect amount,Won by merchant
+CB00935,T0037854,2025-06-14,Unrecognised transaction,Lost by merchant
+CB00936,T0037866,2025-08-13,Unrecognised transaction,Won by merchant
+CB00937,T0037871,2025-04-04,Duplicate charge,Won by merchant
+CB00938,T0037873,2025-03-11,Incorrect amount,Won by merchant
+CB00939,T0037888,2025-04-27,Unrecognised transaction,Won by merchant
+CB00940,T0037939,2025-05-14,Incorrect amount,Won by merchant
+CB00941,T0038012,2025-04-27,Service not received,Won by merchant
+CB00942,T0038055,2025-10-11,Duplicate charge,Won by merchant
+CB00943,T0038057,2025-09-03,Unrecognised transaction,Won by merchant
+CB00944,T0038211,2026-01-24,Service not received,Won by merchant
+CB00945,T0038212,2025-07-30,Duplicate charge,Lost by merchant
+CB00946,T0038235,2025-12-24,Unrecognised transaction,Lost by merchant
+CB00947,T0038248,2025-02-23,Duplicate charge,Won by merchant
+CB00948,T0038257,2025-06-09,Unrecognised transaction,Won by merchant
+CB00949,T0038294,2025-11-23,Service not received,Won by merchant
+CB00950,T0038433,2025-07-11,Unrecognised transaction,Pending
+CB00951,T0038436,2025-09-19,Service not received,Won by merchant
+CB00952,T0038441,2025-07-24,Duplicate charge,Lost by merchant
+CB00953,T0038444,2025-03-01,Service not received,Won by merchant
+CB00954,T0038452,2025-11-12,Service not received,Won by merchant
+CB00955,T0038468,2025-06-14,Service not received,Lost by merchant
+CB00956,T0038491,2025-01-23,Unrecognised transaction,Lost by merchant
+CB00957,T0038533,2025-10-08,Duplicate charge,Lost by merchant
+CB00958,T0038585,2025-03-14,Service not received,Lost by merchant
+CB00959,T0038662,2025-06-03,Incorrect amount,Pending
+CB00960,T0038677,2025-05-13,Service not received,Won by merchant
+CB00961,T0038719,2025-02-15,Service not received,Won by merchant
+CB00962,T0038721,2025-09-16,Duplicate charge,Won by merchant
+CB00963,T0038735,2025-04-27,Service not received,Pending
+CB00964,T0038820,2025-05-20,Service not received,Won by merchant
+CB00965,T0038832,2025-03-15,Incorrect amount,Won by merchant
+CB00966,T0038864,2025-12-14,Unrecognised transaction,Pending
+CB00967,T0038866,2025-11-07,Duplicate charge,Won by merchant
+CB00968,T0038868,2025-05-02,Service not received,Lost by merchant
+CB00969,T0038891,2025-05-09,Service not received,Lost by merchant
+CB00970,T0038934,2025-07-01,Duplicate charge,Won by merchant
+CB00971,T0039200,2025-10-07,Incorrect amount,Lost by merchant
+CB00972,T0039243,2025-12-10,Service not received,Lost by merchant
+CB00973,T0039293,2025-03-09,Duplicate charge,Lost by merchant
+CB00974,T0039335,2025-11-20,Duplicate charge,Pending
+CB00975,T0039346,2025-07-08,Unrecognised transaction,Pending
+CB00976,T0039353,2025-05-22,Service not received,Lost by merchant
+CB00977,T0039366,2025-02-18,Service not received,Pending
+CB00978,T0039385,2025-12-17,Incorrect amount,Lost by merchant
+CB00979,T0039414,2025-04-16,Duplicate charge,Lost by merchant
+CB00980,T0039438,2026-01-19,Service not received,Won by merchant
+CB00981,T0039515,2025-12-17,Unrecognised transaction,Won by merchant
+CB00982,T0039542,2025-05-02,Unrecognised transaction,Lost by merchant
+CB00983,T0039549,2025-03-21,Service not received,Won by merchant
+CB00984,T0039581,2025-03-02,Duplicate charge,Lost by merchant
+CB00985,T0039594,2025-06-24,Service not received,Lost by merchant
+CB00986,T0039597,2025-10-23,Incorrect amount,Won by merchant
+CB00987,T0039609,2025-07-01,Duplicate charge,Lost by merchant
+CB00988,T0039649,2025-06-23,Unrecognised transaction,Won by merchant
+CB00989,T0039757,2025-05-02,Duplicate charge,Pending
+CB00990,T0039953,2025-05-15,Incorrect amount,Won by merchant
+CB00991,T0039956,2025-02-04,Duplicate charge,Pending
+CB00992,T0039968,2025-06-20,Service not received,Lost by merchant
+CB00993,T0039985,2025-08-30,Unrecognised transaction,Won by merchant
+CB00994,T0039992,2025-03-26,Incorrect amount,Lost by merchant

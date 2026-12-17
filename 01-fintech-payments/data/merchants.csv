@@ -1,0 +1,301 @@
+merchant_id,merchant_name,category,risk_tier
+M0001,Groceries Store 001,Groceries,Low
+M0002,Utilities Store 002,Utilities,Low
+M0003,Fuel Store 003,Fuel,High
+M0004,Restaurants Store 004,Restaurants,Medium
+M0005,Groceries Store 005,Groceries,Low
+M0006,Electronics Store 006,Electronics,Low
+M0007,Groceries Store 007,Groceries,Low
+M0008,Utilities Store 008,Utilities,Low
+M0009,Electronics Store 009,Electronics,Medium
+M0010,Groceries Store 010,Groceries,Low
+M0011,Groceries Store 011,Groceries,Low
+M0012,Groceries Store 012,Groceries,Low
+M0013,Travel Store 013,Travel,Low
+M0014,Utilities Store 014,Utilities,Low
+M0015,Groceries Store 015,Groceries,Medium
+M0016,Fuel Store 016,Fuel,Low
+M0017,Restaurants Store 017,Restaurants,Medium
+M0018,Fashion Store 018,Fashion,Low
+M0019,Electronics Store 019,Electronics,Low
+M0020,Fashion Store 020,Fashion,Medium
+M0021,Travel Store 021,Travel,Medium
+M0022,Online Services Store 022,Online Services,Low
+M0023,Pharmacy Store 023,Pharmacy,Low
+M0024,Pharmacy Store 024,Pharmacy,High
+M0025,Online Services Store 025,Online Services,Medium
+M0026,Electronics Store 026,Electronics,Low
+M0027,Groceries Store 027,Groceries,Low
+M0028,Groceries Store 028,Groceries,Medium
+M0029,Online Services Store 029,Online Services,Low
+M0030,Electronics Store 030,Electronics,Low
+M0031,Pharmacy Store 031,Pharmacy,Low
+M0032,Electronics Store 032,Electronics,Low
+M0033,Electronics Store 033,Electronics,Low
+M0034,Fuel Store 034,Fuel,Medium
+M0035,Groceries Store 035,Groceries,Low
+M0036,Restaurants Store 036,Restaurants,Low
+M0037,Pharmacy Store 037,Pharmacy,Low
+M0038,Fashion Store 038,Fashion,Low
+M0039,Restaurants Store 039,Restaurants,High
+M0040,Restaurants Store 040,Restaurants,Medium
+M0041,Online Services Store 041,Online Services,Medium
+M0042,Online Services Store 042,Online Services,Low
+M0043,Groceries Store 043,Groceries,Low
+M0044,Utilities Store 044,Utilities,Low
+M0045,Travel Store 045,Travel,Low
+M0046,Groceries Store 046,Groceries,Low
+M0047,Pharmacy Store 047,Pharmacy,High
+M0048,Pharmacy Store 048,Pharmacy,Medium
+M0049,Groceries Store 049,Groceries,Low
+M0050,Groceries Store 050,Groceries,Low
+M0051,Fashion Store 051,Fashion,Low
+M0052,Fuel Store 052,Fuel,Low
+M0053,Electronics Store 053,Electronics,Medium
+M0054,Pharmacy Store 054,Pharmacy,Low
+M0055,Pharmacy Store 055,Pharmacy,Medium
+M0056,Online Services Store 056,Online Services,Low
+M0057,Utilities Store 057,Utilities,High
+M0058,Online Services Store 058,Online Services,Low
+M0059,Groceries Store 059,Groceries,Low
+M0060,Groceries Store 060,Groceries,Low
+M0061,Fuel Store 061,Fuel,High
+M0062,Groceries Store 062,Groceries,Medium
+M0063,Fashion Store 063,Fashion,Low
+M0064,Groceries Store 064,Groceries,Low
+M0065,Utilities Store 065,Utilities,Low
+M0066,Fuel Store 066,Fuel,Low
+M0067,Pharmacy Store 067,Pharmacy,Low
+M0068,Electronics Store 068,Electronics,Low
+M0069,Electronics Store 069,Electronics,Low
+M0070,Electronics Store 070,Electronics,Low
+M0071,Travel Store 071,Travel,Medium
+M0072,Travel Store 072,Travel,Low
+M0073,Pharmacy Store 073,Pharmacy,High
+M0074,Online Services Store 074,Online Services,Low
+M0075,Restaurants Store 075,Restaurants,Medium
+M0076,Restaurants Store 076,Restaurants,Low
+M0077,Groceries Store 077,Groceries,Low
+M0078,Fashion Store 078,Fashion,Medium
+M0079,Groceries Store 079,Groceries,Low
+M0080,Fuel Store 080,Fuel,Low
+M0081,Pharmacy Store 081,Pharmacy,Low
+M0082,Electronics Store 082,Electronics,Low
+M0083,Travel Store 083,Travel,Low
+M0084,Travel Store 084,Travel,Low
+M0085,Groceries Store 085,Groceries,Low
+M0086,Utilities Store 086,Utilities,Low
+M0087,Utilities Store 087,Utilities,Medium
+M0088,Fuel Store 088,Fuel,Low
+M0089,Utilities Store 089,Utilities,Low
+M0090,Restaurants Store 090,Restaurants,Medium
+M0091,Travel Store 091,Travel,Medium
+M0092,Utilities Store 092,Utilities,Low
+M0093,Restaurants Store 093,Restaurants,High
+M0094,Restaurants Store 094,Restaurants,Low
+M0095,Fuel Store 095,Fuel,Low
+M0096,Fuel Store 096,Fuel,Low
+M0097,Utilities Store 097,Utilities,Medium
+M0098,Groceries Store 098,Groceries,Low
+M0099,Travel Store 099,Travel,Low
+M0100,Utilities Store 100,Utilities,Low
+M0101,Electronics Store 101,Electronics,Low
+M0102,Groceries Store 102,Groceries,Low
+M0103,Groceries Store 103,Groceries,Low
+M0104,Travel Store 104,Travel,Low
+M0105,Groceries Store 105,Groceries,Low
+M0106,Pharmacy Store 106,Pharmacy,Low
+M0107,Electronics Store 107,Electronics,Medium
+M0108,Utilities Store 108,Utilities,Low
+M0109,Fuel Store 109,Fuel,High
+M0110,Fuel Store 110,Fuel,Low
+M0111,Online Services Store 111,Online Services,Low
+M0112,Fashion Store 112,Fashion,Low
+M0113,Fuel Store 113,Fuel,Low
+M0114,Travel Store 114,Travel,Medium
+M0115,Utilities Store 115,Utilities,High
+M0116,Pharmacy Store 116,Pharmacy,Low
+M0117,Utilities Store 117,Utilities,Low
+M0118,Travel Store 118,Travel,Low
+M0119,Restaurants Store 119,Restaurants,Low
+M0120,Groceries Store 120,Groceries,Medium
+M0121,Electronics Store 121,Electronics,Low
+M0122,Utilities Store 122,Utilities,Low
+M0123,Restaurants Store 123,Restaurants,Low
+M0124,Electronics Store 124,Electronics,Low
+M0125,Travel Store 125,Travel,Medium
+M0126,Utilities Store 126,Utilities,Low
+M0127,Groceries Store 127,Groceries,Low
+M0128,Utilities Store 128,Utilities,Medium
+M0129,Online Services Store 129,Online Services,Low
+M0130,Utilities Store 130,Utilities,Medium
+M0131,Fashion Store 131,Fashion,Medium
+M0132,Online Services Store 132,Online Services,Medium
+M0133,Groceries Store 133,Groceries,Low
+M0134,Electronics Store 134,Electronics,Low
+M0135,Pharmacy Store 135,Pharmacy,Medium
+M0136,Fashion Store 136,Fashion,Low
+M0137,Fashion Store 137,Fashion,Medium
+M0138,Utilities Store 138,Utilities,Medium
+M0139,Fuel Store 139,Fuel,Low
+M0140,Groceries Store 140,Groceries,Low
+M0141,Fuel Store 141,Fuel,Low
+M0142,Groceries Store 142,Groceries,Low
+M0143,Fashion Store 143,Fashion,Low
+M0144,Electronics Store 144,Electronics,High
+M0145,Restaurants Store 145,Restaurants,Medium
+M0146,Fuel Store 146,Fuel,Low
+M0147,Groceries Store 147,Groceries,Medium
+M0148,Fuel Store 148,Fuel,Low
+M0149,Utilities Store 149,Utilities,Low
+M0150,Pharmacy Store 150,Pharmacy,Medium
+M0151,Groceries Store 151,Groceries,Medium
+M0152,Fuel Store 152,Fuel,Low
+M0153,Groceries Store 153,Groceries,High
+M0154,Online Services Store 154,Online Services,Low
+M0155,Online Services Store 155,Online Services,Low
+M0156,Fashion Store 156,Fashion,Medium
+M0157,Fuel Store 157,Fuel,Low
+M0158,Electronics Store 158,Electronics,Low
+M0159,Utilities Store 159,Utilities,Low
+M0160,Fashion Store 160,Fashion,Low
+M0161,Electronics Store 161,Electronics,Low
+M0162,Utilities Store 162,Utilities,Medium
+M0163,Fuel Store 163,Fuel,Medium
+M0164,Pharmacy Store 164,Pharmacy,Medium
+M0165,Pharmacy Store 165,Pharmacy,High
+M0166,Fuel Store 166,Fuel,Low
+M0167,Fuel Store 167,Fuel,Low
+M0168,Restaurants Store 168,Restaurants,Medium
+M0169,Groceries Store 169,Groceries,Low
+M0170,Pharmacy Store 170,Pharmacy,Low
+M0171,Travel Store 171,Travel,Low
+M0172,Fuel Store 172,Fuel,Low
+M0173,Fashion Store 173,Fashion,Low
+M0174,Electronics Store 174,Electronics,Low
+M0175,Fuel Store 175,Fuel,Low
+M0176,Online Services Store 176,Online Services,Low
+M0177,Pharmacy Store 177,Pharmacy,Medium
+M0178,Groceries Store 178,Groceries,Medium
+M0179,Utilities Store 179,Utilities,Low
+M0180,Restaurants Store 180,Restaurants,Low
+M0181,Pharmacy Store 181,Pharmacy,Medium
+M0182,Utilities Store 182,Utilities,Low
+M0183,Fuel Store 183,Fuel,Low
+M0184,Groceries Store 184,Groceries,High
+M0185,Online Services Store 185,Online Services,Medium
+M0186,Fuel Store 186,Fuel,High
+M0187,Pharmacy Store 187,Pharmacy,Low
+M0188,Fashion Store 188,Fashion,Low
+M0189,Restaurants Store 189,Restaurants,Low
+M0190,Fashion Store 190,Fashion,Low
+M0191,Fashion Store 191,Fashion,Low
+M0192,Groceries Store 192,Groceries,Medium
+M0193,Electronics Store 193,Electronics,Medium
+M0194,Online Services Store 194,Online Services,Low
+M0195,Restaurants Store 195,Restaurants,Medium
+M0196,Groceries Store 196,Groceries,Low
+M0197,Fuel Store 197,Fuel,Low
+M0198,Restaurants Store 198,Restaurants,Medium
+M0199,Travel Store 199,Travel,Low
+M0200,Pharmacy Store 200,Pharmacy,Medium
+M0201,Utilities Store 201,Utilities,Low
+M0202,Restaurants Store 202,Restaurants,Low
+M0203,Groceries Store 203,Groceries,Low
+M0204,Fuel Store 204,Fuel,Low
+M0205,Groceries Store 205,Groceries,Low
+M0206,Pharmacy Store 206,Pharmacy,Medium
+M0207,Utilities Store 207,Utilities,Low
+M0208,Utilities Store 208,Utilities,Low
+M0209,Online Services Store 209,Online Services,Low
+M0210,Online Services Store 210,Online Services,Low
+M0211,Groceries Store 211,Groceries,Low
+M0212,Restaurants Store 212,Restaurants,Low
+M0213,Groceries Store 213,Groceries,Low
+M0214,Restaurants Store 214,Restaurants,Low
+M0215,Fashion Store 215,Fashion,Low
+M0216,Groceries Store 216,Groceries,Low
+M0217,Travel Store 217,Travel,Low
+M0218,Fuel Store 218,Fuel,Low
+M0219,Electronics Store 219,Electronics,Low
+M0220,Fashion Store 220,Fashion,Low
+M0221,Utilities Store 221,Utilities,Low
+M0222,Groceries Store 222,Groceries,High
+M0223,Groceries Store 223,Groceries,Low
+M0224,Groceries Store 224,Groceries,Low
+M0225,Fashion Store 225,Fashion,High
+M0226,Fashion Store 226,Fashion,Low
+M0227,Fuel Store 227,Fuel,Low
+M0228,Online Services Store 228,Online Services,Medium
+M0229,Fuel Store 229,Fuel,Medium
+M0230,Restaurants Store 230,Restaurants,Low
+M0231,Fuel Store 231,Fuel,Low
+M0232,Fashion Store 232,Fashion,Medium
+M0233,Groceries Store 233,Groceries,Low
+M0234,Fashion Store 234,Fashion,Low
+M0235,Online Services Store 235,Online Services,Low
+M0236,Restaurants Store 236,Restaurants,Low
+M0237,Travel Store 237,Travel,Low
+M0238,Groceries Store 238,Groceries,Low
+M0239,Online Services Store 239,Online Services,High
+M0240,Restaurants Store 240,Restaurants,Low
+M0241,Restaurants Store 241,Restaurants,Low
+M0242,Utilities Store 242,Utilities,Low
+M0243,Travel Store 243,Travel,Low
+M0244,Online Services Store 244,Online Services,Low
+M0245,Restaurants Store 245,Restaurants,Low
+M0246,Utilities Store 246,Utilities,Medium
+M0247,Pharmacy Store 247,Pharmacy,Medium
+M0248,Groceries Store 248,Groceries,Low
+M0249,Restaurants Store 249,Restaurants,High
+M0250,Utilities Store 250,Utilities,Low
+M0251,Online Services Store 251,Online Services,Low
+M0252,Groceries Store 252,Groceries,Low
+M0253,Electronics Store 253,Electronics,Low
+M0254,Electronics Store 254,Electronics,Low
+M0255,Pharmacy Store 255,Pharmacy,Low
+M0256,Fuel Store 256,Fuel,Low
+M0257,Online Services Store 257,Online Services,Low
+M0258,Online Services Store 258,Online Services,Low
+M0259,Restaurants Store 259,Restaurants,Low
+M0260,Online Services Store 260,Online Services,Low
+M0261,Fashion Store 261,Fashion,High
+M0262,Electronics Store 262,Electronics,Low
+M0263,Groceries Store 263,Groceries,Medium
+M0264,Electronics Store 264,Electronics,High
+M0265,Travel Store 265,Travel,High
+M0266,Utilities Store 266,Utilities,Low
+M0267,Groceries Store 267,Groceries,Low
+M0268,Groceries Store 268,Groceries,Low
+M0269,Groceries Store 269,Groceries,Low
+M0270,Groceries Store 270,Groceries,Medium
+M0271,Electronics Store 271,Electronics,Low
+M0272,Online Services Store 272,Online Services,Low
+M0273,Restaurants Store 273,Restaurants,Low
+M0274,Pharmacy Store 274,Pharmacy,Low
+M0275,Restaurants Store 275,Restaurants,Low
+M0276,Fuel Store 276,Fuel,Medium
+M0277,Pharmacy Store 277,Pharmacy,Medium
+M0278,Travel Store 278,Travel,Low
+M0279,Fuel Store 279,Fuel,High
+M0280,Groceries Store 280,Groceries,Medium
+M0281,Groceries Store 281,Groceries,High
+M0282,Fuel Store 282,Fuel,Low
+M0283,Groceries Store 283,Groceries,Low
+M0284,Fuel Store 284,Fuel,High
+M0285,Groceries Store 285,Groceries,Low
+M0286,Online Services Store 286,Online Services,Low
+M0287,Restaurants Store 287,Restaurants,Low
+M0288,Electronics Store 288,Electronics,Medium
+M0289,Electronics Store 289,Electronics,Low
+M0290,Fuel Store 290,Fuel,Low
+M0291,Restaurants Store 291,Restaurants,Low
+M0292,Utilities Store 292,Utilities,Low
+M0293,Online Services Store 293,Online Services,High
+M0294,Online Services Store 294,Online Services,Medium
+M0295,Groceries Store 295,Groceries,Medium
+M0296,Fashion Store 296,Fashion,Low
+M0297,Fashion Store 297,Fashion,Medium
+M0298,Travel Store 298,Travel,Low
+M0299,Groceries Store 299,Groceries,Low
+M0300,Fuel Store 300,Fuel,Medium
