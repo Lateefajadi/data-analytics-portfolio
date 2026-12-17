@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lateefajadi | Data Analytics Portfolio</title>
+<meta name="description" content="Excel and SQL data analysis projects by Lateefajadi.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f7f7f5;--card:#ffffff;--ink:#1d1d1f;--muted:#6b6b70;--line:#e4e4e0;--accent:#0f6e56;--accent2:#c2410c}
+@media (prefers-color-scheme: dark){:root{--bg:#121214;--card:#1c1c20;--ink:#ecece8;--muted:#9a9aa0;--line:#2c2c32;--accent:#3fb89a;--accent2:#fb923c}}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+header h1{font-size:2rem;margin:0 0 4px}
+header p{margin:0;color:var(--muted)}
+nav{margin-top:16px;display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--accent);text-decoration:none;font-weight:600}
+section{margin-top:40px}
+h2{font-size:1.35rem;margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:1.5rem;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.9rem}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.charts .card{margin:0}
+canvas{max-height:260px}
+ul{padding-left:20px;margin:8px 0}
+li{margin-bottom:6px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85rem}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;overflow-x:auto;white-space:pre}
+.tag{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-right:6px}
+.status{color:var(--accent2);font-weight:600}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Lateefajadi</h1>
+  <p>Data analysis with Excel and SQL. Practice projects with written reasoning for every step.</p>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#fintech">Fintech payments study</a>
+    <a href="#sql">SQL queries</a>
+    <a href="#about">About this work</a>
+    <a href="https://github.com/Lateefajadi/data-analytics-portfolio">GitHub repository</a>
+  </nav>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Data analysis</span><span class="tag">Fintech</span>
+    <h3 style="margin:8px 0 4px">1. Payments performance analysis</h3>
+    <p>Where a payments business makes money, where it loses money to declines and chargebacks, and which merchants and customers matter most. Built on 40,000 synthetic card transactions from 2025.</p>
+    <p><a href="#fintech">Read the findings</a> · <a href="https://github.com/Lateefajadi/data-analytics-portfolio/tree/main/01-fintech-payments">View the code and data</a></p>
+  </div>
+  <div class="card">
+    <span class="tag">Excel</span><span class="tag">Pivot tables</span><span class="tag">Dashboards</span>
+    <h3 style="margin:8px 0 4px">2. Excel analysis of the same data</h3>
+    <p class="status">In progress</p>
+    <p>A pivot-table and formula-driven workbook built on the same dataset, so the Excel and SQL results can be checked against each other.</p>
+  </div>
+</section>
+
+<section id="fintech">
+  <h2>Project 1: Payments performance analysis</h2>
+  <div class="grid">
+    <div class="stat"><b>40,000</b><span>card attempts in 2025</span></div>
+    <div class="stat"><b>93.0%</b><span>approval rate</span></div>
+    <div class="stat"><b>NGN 2,129m</b><span>approved value</span></div>
+    <div class="stat"><b>994</b><span>chargebacks</span></div>
+  </div>
+
+  <div class="charts" style="margin-top:16px">
+    <div class="card"><h3>Chargeback rate by merchant risk tier</h3><canvas id="riskChart"></canvas>
+      <p style="color:var(--muted);font-size:.9rem">High-risk merchants lose about three times as many approved transactions to chargebacks as Low or Medium merchants.</p></div>
+    <div class="card"><h3>Chargeback rate by channel</h3><canvas id="chanChart"></canvas>
+      <p style="color:var(--muted);font-size:.9rem">Online transactions carry the highest chargeback rate, ahead of in-store and mobile.</p></div>
+    <div class="card"><h3>Approved value by category (NGN millions)</h3><canvas id="catChart"></canvas>
+      <p style="color:var(--muted);font-size:.9rem">Electronics is the largest category by approved value, followed by Travel.</p></div>
+    <div class="card"><h3>Decline reasons</h3><canvas id="decChart"></canvas>
+      <p style="color:var(--muted);font-size:.9rem">Declines are spread almost evenly across four reasons, so no single fix would reduce them much.</p></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>Key findings</h3>
+    <ul>
+      <li>The approval rate stayed steady near 93% across all twelve months, so there's no sign of a sudden drop in performance.</li>
+      <li>Chargeback risk is concentrated in High-risk merchants. Targeting monitoring and merchant reviews there would cover most of the losses.</li>
+      <li>Because declines are spread evenly across reasons, reducing them would need several separate changes, not one.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sql">
+  <h2>Example SQL: chargeback rate by risk tier</h2>
+  <p style="color:var(--muted)">The full set of eight queries is in <a href="https://github.com/Lateefajadi/data-analytics-portfolio/blob/main/01-fintech-payments/sql/02_analysis.sql">02_analysis.sql</a>. This is one of them.</p>
+<pre>SELECT m.risk_tier,
+       COUNT(DISTINCT t.transaction_id) AS approved_txns,
+       COUNT(cb.chargeback_id) AS chargebacks,
+       ROUND(100 * COUNT(cb.chargeback_id)
+             / COUNT(DISTINCT t.transaction_id), 3) AS chargeback_rate_pct
+FROM transactions t
+JOIN merchants m ON m.merchant_id = t.merchant_id
+LEFT JOIN chargebacks cb ON cb.transaction_id = t.transaction_id
+WHERE t.status = 'Approved'
+GROUP BY m.risk_tier
+ORDER BY chargeback_rate_pct DESC;</pre>
+</section>
+
+<section id="about">
+  <h2>About this work</h2>
+  <div class="card">
+    <p>These are practice projects built to demonstrate method. The data is synthetic, generated from a fixed seed so anyone can reproduce the results. Every query and finding can be explained step by step.</p>
+    <p>Figures on this page were checked against the generated data. The SQL queries are written for MySQL 8.0 and are included in full in the repository.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Lateefajadi · <a href="https://github.com/Lateefajadi">github.com/Lateefajadi</a></p>
+</footer>
+</main>
+
+<script>
+const D = {"risk": {"High": 6.73, "Low": 2.39, "Medium": 1.99}, "chan": {"Mobile": 2.24, "Online": 3.37, "POS": 2.32}, "cat": {"Electronics": 869.5, "Travel": 425.9, "Fashion": 198.9, "Groceries": 181.2, "Online Services": 149.7, "Utilities": 130.7, "Fuel": 84.5, "Restaurants": 53.3, "Pharmacy": 35.6}, "dec": {"Insufficient funds": 722, "Suspected fraud": 710, "Card limit exceeded": 700, "Expired card": 684}};
+const css = getComputedStyle(document.documentElement);
+const accent = css.getPropertyValue('--accent').trim() || '#0f6e56';
+const accent2 = css.getPropertyValue('--accent2').trim() || '#c2410c';
+const grid = 'rgba(128,128,128,0.15)';
+const base = {responsive:true,plugins:{legend:{display:false}},scales:{x:{grid:{color:grid}},y:{grid:{color:grid},beginAtZero:true}}};
+function bar(id, labels, values, color, fmt){
+  new Chart(document.getElementById(id), {type:'bar',
+    data:{labels, datasets:[{data:values, backgroundColor:color, borderRadius:6}]},
+    options:{...base, plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>fmt(c.parsed.y ?? c.parsed.x)}}}}});
+}
+const pct = v => v.toFixed(2) + '%';
+bar('riskChart', Object.keys(D.risk), Object.values(D.risk), accent, pct);
+bar('chanChart', Object.keys(D.chan), Object.values(D.chan), accent, pct);
+bar('catChart', Object.keys(D.cat), Object.values(D.cat), accent, v => 'NGN ' + v.toFixed(1) + 'm');
+new Chart(document.getElementById('decChart'), {type:'doughnut',
+  data:{labels:Object.keys(D.dec), datasets:[{data:Object.values(D.dec), backgroundColor:[accent,accent2,'#6366f1','#94a3b8']}]},
+  options:{responsive:true,plugins:{legend:{position:'bottom',labels:{color:css.getPropertyValue('--ink')}}}}});
+</script>
+</body>
+</html>
