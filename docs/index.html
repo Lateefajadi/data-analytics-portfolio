@@ -34,6 +34,7 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:
 .status{color:var(--accent2);font-weight:600}
 footer{margin-top:48px;color:var(--muted);font-size:.85rem}
 a{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600}
 </style>
 </head>
 <body>
@@ -43,6 +44,7 @@ a{color:var(--accent)}
   <p>Data analysis with Excel and SQL. Practice projects with written reasoning for every step.</p>
   <nav>
     <a href="#projects">Projects</a>
+    <a href="#cleaning">Data cleaning</a>
     <a href="#fintech">Fintech payments study</a>
     <a href="#sql">SQL queries</a>
     <a href="#about">About this work</a>
@@ -62,13 +64,46 @@ a{color:var(--accent)}
     <span class="tag">Excel</span><span class="tag">Data cleaning</span>
     <h3 style="margin:8px 0 4px">2. Data cleaning in Excel</h3>
     <p>Cleaning a messy sales file of 40 orders: duplicate rows, mixed date formats, prices stored as text, and inconsistent labels. Every change is logged with its reason.</p>
-    <p><a href="https://github.com/Lateefajadi/Data-cleaning-on-excel">View the project and cleaning log</a></p>
+    <p><a href="#cleaning">See the analysis</a> · <a href="https://github.com/Lateefajadi/Data-cleaning-on-excel">View the repository</a></p>
   </div>
   <div class="card">
     <span class="tag">Excel</span><span class="tag">Pivot tables</span><span class="tag">Dashboards</span>
     <h3 style="margin:8px 0 4px">3. Excel analysis of the same data</h3>
     <p class="status">In progress</p>
     <p>A pivot-table and formula-driven workbook built on the same dataset, so the Excel and SQL results can be checked against each other.</p>
+  </div>
+</section>
+
+<section id="cleaning">
+  <h2>Project 2: Data cleaning in Excel</h2>
+  <p style="color:var(--muted)">A messy sales file of 41 rows, cleaned to 40 orders. Every change is logged with its reason, and the revenue figures below come from the cleaned data.</p>
+  <div class="grid">
+    <div class="stat"><b>41 → 40</b><span>rows before and after</span></div>
+    <div class="stat"><b>13</b><span>logged changes</span></div>
+    <div class="stat"><b>NGN 2,365,300</b><span>completed revenue</span></div>
+    <div class="stat"><b>34 of 40</b><span>orders completed</span></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>1. Data quality before and after</h3>
+    <table><thead><tr><th>Issue</th><th>Before</th><th>After</th></tr></thead><tbody><tr><td>Order rows</td><td>41</td><td>40</td></tr><tr><td>Duplicate orders</td><td>1</td><td>0</td></tr><tr><td>Dates not in one format</td><td>5</td><td>0</td></tr><tr><td>Prices stored as text</td><td>41</td><td>0</td></tr><tr><td>Labels with wrong case or spacing</td><td>6</td><td>0</td></tr><tr><td>Blank customer or sales rep</td><td>6</td><td>0 blank (6 labelled Unknown)</td></tr><tr><td>Negative amounts</td><td>1</td><td>0</td></tr><tr><td>Amount not equal to Qty × Price</td><td>1</td><td>0</td></tr></tbody></table>
+    <p style="color:var(--muted);font-size:.9rem">Counts come from the raw file and the cleaned file, checked with a script. Every issue in the raw file is resolved, except the ORD-1012 amount, which was corrected on an assumption and is marked for confirmation.</p>
+  </div>
+
+  <div class="card">
+    <h3>2. Revenue by status</h3>
+    <table><thead><tr><th>Status</th><th>Orders</th><th>Amount</th><th>Counts as revenue?</th></tr></thead><tbody><tr><td>Completed</td><td>34</td><td>NGN 2,365,300</td><td>Yes</td></tr><tr><td>Pending</td><td>4</td><td>NGN 806,000</td><td>Reported separately</td></tr><tr><td>Refunded</td><td>1</td><td>NGN 95,000</td><td>No</td></tr><tr><td>Cancelled</td><td>1</td><td>NGN 180,000</td><td>No</td></tr></tbody></table>
+    <p style="color:var(--muted);font-size:.9rem">Only Completed orders count as revenue. Pending orders are shown separately because they aren't confirmed yet.</p>
+  </div>
+
+  <div class="card">
+    <h3>3. Completed revenue by category</h3>
+    <table><thead><tr><th>Category</th><th>Orders (all statuses)</th><th>Completed revenue</th></tr></thead><tbody><tr><td>Electronics</td><td>10</td><td>NGN 980,000</td></tr><tr><td>Travel</td><td>4</td><td>NGN 560,000</td></tr><tr><td>Groceries</td><td>6</td><td>NGN 289,200</td></tr><tr><td>Fashion</td><td>6</td><td>NGN 270,000</td></tr><tr><td>Utilities</td><td>3</td><td>NGN 120,000</td></tr><tr><td>Restaurants</td><td>4</td><td>NGN 63,500</td></tr><tr><td>Fuel</td><td>2</td><td>NGN 48,000</td></tr><tr><td>Pharmacy</td><td>5</td><td>NGN 34,600</td></tr></tbody></table>
+  </div>
+
+  <div class="card">
+    <h3>4. Cleaning log</h3>
+    <div style="overflow-x:auto"><table><thead><tr><th>Order</th><th>Field</th><th>Before</th><th>After</th><th>Reason</th></tr></thead><tbody><tr><td>ORD-1008</td><td>status</td><td>&#x27;Completed &#x27;</td><td>&#x27;Completed&#x27;</td><td>Removed extra spaces</td></tr><tr><td>ORD-1002</td><td>date</td><td>2025-05-01 00:00:00</td><td>2025-01-05 00:00:00</td><td>Date 05/01/2025 read as day-first (5 Jan 2025), matching the other January orders</td></tr><tr><td>ORD-1012</td><td>amt</td><td>-65000</td><td>65000</td><td>Amount was -65,000 with Qty x Price = 65,000; treated as a sign error. Confirm against the source system</td></tr><tr><td>ORD-1013</td><td>cat</td><td>groceries</td><td>Groceries</td><td>Capitalisation standardised</td></tr><tr><td>ORD-1002</td><td>cust</td><td>ada okafor</td><td>Ada Okafor</td><td>Capitalisation standardised; matches ORD-1034</td></tr><tr><td>ORD-1034</td><td>cust</td><td>Ada okafor</td><td>Ada Okafor</td><td>Capitalisation standardised</td></tr><tr><td>ORD-1009</td><td>region</td><td>abuja</td><td>Abuja</td><td>Capitalisation standardised</td></tr><tr><td>ORD-1005</td><td>cust</td><td>None</td><td>Unknown</td><td>Missing customer name</td></tr><tr><td>ORD-1006</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr><tr><td>ORD-1010</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr><tr><td>ORD-1014</td><td>cust</td><td>None</td><td>Unknown</td><td>Missing customer name</td></tr><tr><td>ORD-1021</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr><tr><td>ORD-1040</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr></tbody></table></div>
   </div>
 </section>
 
