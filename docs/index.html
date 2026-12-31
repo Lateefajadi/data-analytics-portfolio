@@ -106,7 +106,38 @@ table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}th,td{t
     <div style="overflow-x:auto"><table><thead><tr><th>Order</th><th>Field</th><th>Before</th><th>After</th><th>Reason</th></tr></thead><tbody><tr><td>ORD-1008</td><td>status</td><td>&#x27;Completed &#x27;</td><td>&#x27;Completed&#x27;</td><td>Removed extra spaces</td></tr><tr><td>ORD-1002</td><td>date</td><td>2025-05-01 00:00:00</td><td>2025-01-05 00:00:00</td><td>Date 05/01/2025 read as day-first (5 Jan 2025), matching the other January orders</td></tr><tr><td>ORD-1012</td><td>amt</td><td>-65000</td><td>65000</td><td>Amount was -65,000 with Qty x Price = 65,000; treated as a sign error. Confirm against the source system</td></tr><tr><td>ORD-1013</td><td>cat</td><td>groceries</td><td>Groceries</td><td>Capitalisation standardised</td></tr><tr><td>ORD-1002</td><td>cust</td><td>ada okafor</td><td>Ada Okafor</td><td>Capitalisation standardised; matches ORD-1034</td></tr><tr><td>ORD-1034</td><td>cust</td><td>Ada okafor</td><td>Ada Okafor</td><td>Capitalisation standardised</td></tr><tr><td>ORD-1009</td><td>region</td><td>abuja</td><td>Abuja</td><td>Capitalisation standardised</td></tr><tr><td>ORD-1005</td><td>cust</td><td>None</td><td>Unknown</td><td>Missing customer name</td></tr><tr><td>ORD-1006</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr><tr><td>ORD-1010</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr><tr><td>ORD-1014</td><td>cust</td><td>None</td><td>Unknown</td><td>Missing customer name</td></tr><tr><td>ORD-1021</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr><tr><td>ORD-1040</td><td>rep</td><td>None</td><td>Unknown</td><td>Missing sales rep</td></tr></tbody></table></div>
   </div>
 </section>
-
+<section id="excel">
+  <h2>Project 3: Excel sales analysis</h2>
+  <div class="card">
+    <h3>Completed revenue by status</h3>
+    <table>
+      <thead><tr><th>Status</th><th>Orders</th><th>Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Completed</td><td>34</td><td>NGN 2,365,300</td></tr>
+        <tr><td>Pending</td><td>4</td><td>NGN 806,000</td></tr>
+        <tr><td>Refunded</td><td>1</td><td>NGN 95,000</td></tr>
+        <tr><td>Cancelled</td><td>1</td><td>NGN 180,000</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <h3>Completed revenue by category</h3>
+    <table>
+      <thead><tr><th>Category</th><th>Completed revenue</th></tr></thead>
+      <tbody>
+        <tr><td>Electronics</td><td>NGN 980,000</td></tr>
+        <tr><td>Travel</td><td>NGN 560,000</td></tr>
+        <tr><td>Groceries</td><td>NGN 289,200</td></tr>
+        <tr><td>Fashion</td><td>NGN 270,000</td></tr>
+        <tr><td>Utilities</td><td>NGN 120,000</td></tr>
+        <tr><td>Restaurants</td><td>NGN 63,500</td></tr>
+        <tr><td>Fuel</td><td>NGN 48,000</td></tr>
+        <tr><td>Pharmacy</td><td>NGN 34,600</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+  
 <section id="fintech">
   <h2>Project 1: Payments performance analysis</h2>
   <div class="grid">
